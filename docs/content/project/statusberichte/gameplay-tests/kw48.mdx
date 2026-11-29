@@ -1,0 +1,89 @@
+# Gameplay-Test-Report: KW 48
+
+- **Datum:** 29.11.2026
+- **Tester:** Rebecca John
+- **Getesteter Stand:** 0.0.10 / 58ac0ce
+
+### 1. Umfang
+
+- **Relevante Änderungen vorhanden?**
+  - [x] Ja
+  - [ ] Nein, Test entfällt (kurze Begründung)
+- **Geprüfte Änderungen / Storys:**
+  - `story#6`
+  - `coding#106`
+  - `builders#107`
+  - `orga#190`
+
+### 2. Testergebnis
+
+| ID | Bereich / Story | Erwartetes Verhalten | Ergebnis | Schweregrad | Geöffnetes Issue |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| T1 | Aufwachen im Starthaus | Spawn im Haus, Wecker klingelt, Quest "Das Erwachen" wird angezeigt | bestanden | ------- | ------- |
+| T2 | Blick aus dem Fenster | Kamerafahrt wird gestartet, Musik läuft, Willkommenstext wird angezeigt | fehlgeschlagen | medium | `assets#157` (neu) |
+| T3 | Verpflegung aus der Truhe | Bei Klicken auf die Truhe erhält der Spieler ein Bündel, Brot und Äpfel | bestanden | ------- | ------- |
+| T4 | Teleportation zur Hauptinsel | Bei Betreten des Teleportationsbereich wird der Spieler zum Eingang des Hochschulgrundstücks teleportiert | bestanden | ------- | ------- |
+| T5 | Reden mit NPC Ersti Coach | Bei Rechtklick öffnet sich das Dialogfenster mit Begrüßungstext | fehlgeschlagen | medium | `assets#157` (neu) |
+| T6 | Betreten der Hochschule | Bei Rechtsklick öffnet sich die Eingangstür und der Spieler kann durchgehen | fehlgeschlagen | urgent | `assets#171` (bereits vorhanden) |
+
+### 3. Befunde
+
+#### Befund 1: Schriftzug zu groß
+- **Schweregrad:** Medium 
+- **Betroffene Änderung:** `coding#106`
+- **Schritte zur Reproduktion:**
+  1. Quest "Das Erwachen" starten
+  2. Aus dem Fenster schauen
+  3. Kamerafahrt bis zum Ende schauen
+- **Erwartetes Verhalten:** Willkommenstext vollständig lesbar
+- **Tatsächliches Verhalten:** Schriftzug "Duale Hochschule Sachsen" zu groß -> das "D" (Anfang) und "n" (Ende) sind außerhalb des Bildschirms
+- **GitHub Issue:** `assets#157` (neu)
+
+#### Befund 2: NPC Bezeichnung
+- **Schweregrad:** Medium 
+- **Betroffene Änderung:** `coding#106`, `assets#73`
+- **Schritte zur Reproduktion:**
+  1. Quest "Das Erwachen" starten
+  2. Wecker ausmachen, aus dem Fenster schauen, Verpflegung aus der Truhe holen
+  3. Zum Teleporter gehen
+  4. Auf der Hauptinsel ankommen
+  5. Rechtsklick auf den NPC am Eingang
+- **Erwartetes Verhalten:** Questbeschreibung sagt dem Spieler, dass er zum Ersti Coach am Eingang gehen soll
+- **Tatsächliches Verhalten:** Ersti Coach wird noch als Professor betitelt, im Dialogfenster ebenso
+- **GitHub Issue:** `assets#157` (neu)
+
+#### Befund 3: Eingangstür
+- **Schweregrad:** Urgent 
+- **Betroffene Änderung:** `assets#36`, `coding#56`, `coding#65`
+- **Schritte zur Reproduktion:**
+  1. Zum Haupteingang der DHSN gehen
+  2. Rechtsklick auf die Tür
+  3. Versuchen durchzugehen
+- **Erwartetes Verhalten:** Spieler kann ohne Probleme durchgehen
+- **Tatsächliches Verhalten:** Collision-Box bleibt bestehen -> Spieler kommt nicht durch die Tür durch
+- **GitHub Issue:** `assets#171` (bereits vorhanden)
+
+### 4. Story-Abdeckung
+
+- [x] Alle für diese Woche relevanten Storys wurden geprüft.
+
+| Story | Geprüft? | Anmerkung |
+| :--- | :--- | :--- |
+| Quest "Das Erwachen" (`story#6`) | Ja | siehe Befunde |
+
+### 5. Gesamtbewertung
+
+- [ ] 🟢 **bestanden** (keine offenen Befunde)
+- [ ] 🟡 **bestanden mit Einschränkungen** (Befunde mit niedriger Priorität)
+- [x] 🔴 **nicht bestanden** (Blocker oder mehrere schwerwiegende Befunde)
+
+**Zusammenfassung:** 
+Soweit alles schon sehr cool eingerichtet. Zwischenzeitlich gab es auch Probleme mit der Truhe im Starthaus, welche anscheinend behoben wurden (Stand 29.11.2026 14:15).
+Das Bau-Team hat schon einen guten Fortschritt erbracht und bereits Bereiche für zukünftige Quests vorbereitet. 
+Das Problem mit der Tür ist schon bekannt.
+
+**Empfehlung:** 
+Sofern umsetzbar, denke ich, wäre es cool, wenn bei den NPCs statt "NPC" deren jeweiliger Name überm Kopf steht.
+
+- https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/174 
+- https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/175
