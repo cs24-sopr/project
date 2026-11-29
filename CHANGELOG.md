@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-11-29]
+
+### Fixed
+
+- Prevented `scripts/export_status_pdf.py` from falling back to older sprint
+  or calendar-week reports when a team has not submitted for the target sprint.
+- Added support for `*`-prefixed markdown bullet and checklist items in
+  `scripts/export_status_pdf.py`.
+
+### Added
+
+- Unit tests for `scripts/export_status_pdf.py` in
+  `tests/test_export_status_pdf.py`.
+- Sprint 5 / KW 48 status reports for Orga (`orga-lead-infra/sprint-5.mdx`),
+  RI (`ri-wochenberichte/kw48.mdx`), and `Wochenbericht_5.pdf`.
+
 ## [2026-11-09]
 
 ### Added

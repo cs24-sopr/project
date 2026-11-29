@@ -103,24 +103,6 @@ def find_team_report(team_path: str, sprint_num: int) -> Optional[str]:
         if os.path.exists(p):
             return p
 
-    # Priority 3: any other kw files in reverse order
-    for kw in range(48, 40, -1):
-        for ext in (".mdx", ".md"):
-            for prefix in ("kw", "KW"):
-                candidate = os.path.join(team_path, f"{prefix}{kw}{ext}")
-                if os.path.exists(candidate):
-                    return candidate
-
-    # Priority 4: any other non-README mdx/md file
-    all_files = [
-        f
-        for f in os.listdir(team_path)
-        if f.endswith((".mdx", ".md")) and not f.startswith("README")
-    ]
-    if all_files:
-        all_files.sort()
-        return os.path.join(team_path, all_files[-1])
-
     return None
 
 
@@ -282,7 +264,7 @@ class MDXCollectionRenderer:
                 continue
 
             # Bullet points / Checklist items
-            if line.strip().startswith("- "):
+            if line.strip().startswith(("- ", "* ")):
                 clean_line = line.strip()[2:].strip()
 
                 # Checkbox
