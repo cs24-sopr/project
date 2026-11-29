@@ -1,0 +1,104 @@
+---
+sidebar_position: 6
+---
+
+# RI Wöchentliches Update: KW 48
+
+- **Projekt:** Virtueller Nachbau der DHSN Leipzig
+- **Datum:** 2026-11-29
+- **Berichtszeitraum:** KW 48
+- **RI-Team / Ersteller:** Organisation, Leitung und Infrastruktur (Lucas)
+
+---
+
+### Gesamtstatus
+- [ ] 🟢 **stabil**
+- [x] 🟡 **Risiken / Klärungen**
+- [ ] 🔴 **relevante Blocker**
+
+---
+
+### Wichtige Änderungen
+- `orga`: Quest-Meilensteine (`#175` / PR `#185`), Präsentations-Abstimmung
+  (`#126`) und Quest-1-Tracking (`#190`) abgeschlossen. Server-Rollback am
+  27.11. ohne Fortschrittsverlust (`#224`); Datapack-Deploy-Skript (`#220`)
+  repariert und Simulation Distance temporär erhöht (`#219`).
+- `gameplay-tests`: Test-Report KW 48 (`kw48.mdx`, PR `#222`, Datapack
+  `0.0.10`) für Quest 1 (Das Erwachen) gemerged: nicht bestanden (3 von 6
+  Tests ok; Befunde `assets#157` Schriftzug/NPC und `assets#171` Tür).
+- `asset-design`: 14 Asset-Tickets im Bericht abgeschlossen (u. a. NPCs
+  `#90`, `#117`, `#133`, `#140`, Wahrheitstabellen `#119`, Server `#135`,
+  Monitor `#137`, Thermometer `#123`); danach am 28.11. zusätzlich `#134`
+  (Sabine Graser) und `#165` (Ersti-Coach-Animation) gemerged.
+- `builder`: 9 Bau-Tickets laut Sprint-5-Bericht abgeschlossen (`#123`,
+  `#129`, `#145`, `#165`, `#174`, `#177`, `#181`-`#183`); weitere
+  Raum-Tickets (`#144`, `#178`, `#179`, `#193`, `#194`, `#196`, `#204`,
+  `#216`) inzwischen ebenfalls geschlossen.
+- `story-design`: 8 Story-Tickets abgeschlossen (`#7` Finale, `#12`
+  Library, `#24` Finanzielle Zukunft, `#25` Gefahr aus dem Netz, `#27`
+  Steuerprüfung, `#28` Der letzte Schliff, `#29` Lost in Translation,
+  `#30` Prioritätenliste).
+- `recherche`: Raumfotos (`recherche#9`) abgeschlossen; Arbeit an
+  Commandblock-Recherche (`#5`) und Quest-2-Konfiguration (`orga#212`).
+- `coding-interactions` (laut GitHub, Sprint-5-Bericht ausstehend):
+  Releases `0.0.8`-`0.0.10` erstellt; Quests Das Erwachen (PR `#127`),
+  Bibliothek (PR `#99`, `#152`), Operation Erstsemester (PR `#132`),
+  Schaltalgebra (PR `#139`) und ECTS (PR `#138`) gemerged; PR `#172`
+  (Auf Wohnungssuche) offen.
+
+### Neue / geänderte Schnittstellen
+- `asset-design`: Ticket-Annahmeschluss am 27.11.2026; letzter Asset-Sprint
+  läuft bis 06.12.2026 (bei Bedarf Anpassungen für Coding-Integration).
+- `builder` / `story-design`: Zahlreiche neue Raum- und Bau-Tickets
+  (`project#178`-`#183`, `#193`-`#198`, `#200`, `#201`, `#204`, `#214`,
+  `#215`) aus den ausgearbeiteten Quests.
+- `orga#126`: Präsentationsreihenfolge abgestimmt (Orga, Story, Recherche,
+  Bauen, Assets, Implementierung).
+- `orga#205` / `#206`: Cross-Repo-Tracking für Quest 2 (inkl. Kompass-Setup
+  `assets#173`, Integration `project#212`) und Quest 3 (Das große Finale).
+
+### Konflikte / offene Entscheidungen
+- **Ausstehender KW-48-Bericht (`project#213`):** Sprint-5-Bericht des
+  Coding-Teams (`sprint-5.mdx`) fehlt noch (5 von 6 Teams in
+  `Wochenbericht_5.pdf` enthalten).
+- **Publikation und Lizenzierung (`orga#97`, `#142`):** Review von PR
+  `#187` und Klärung der Lizenz-Compliance stehen noch aus.
+- **Quest-Meilensteine 2 & 3 (`orga#205`, `#206`):** Quest 2 (Frist 26.11.)
+  und Quest 3 (Frist 29.11.) haben noch offene Teilaufgaben (`project#124`,
+  `#212`, `assets#173`, `#148`).
+
+### Blocker
+- **Eingangstür blockiert (`dhsn-minecraft-assets#171`, Urgent):** Laut
+  Gameplay-Test KW 48 versperrt die Collision-Box der DHSN-Eingangstür den
+  Zugang zum Hauptgebäude (Test T6 fehlgeschlagen).
+- **Teamkapazität (`recherche`):** Mitarbeit eines Teammitglieds bleibt
+  laut Wochenbericht KW 48 weiterhin aus.
+- **Gelöst seit Vorwoche:** Raumfotos (`recherche#9`) abgeschlossen;
+  Deploy-Fehler (`#220`) und World-Incident (`#224`) behoben.
+
+### Wichtige Termine
+- **29.11.2026 (23:59 Uhr):** Quest-Meilenstein 3 & Week 5 Submission.
+- **04.12.2026 (23:59 Uhr):** Abgabefrist für Week 6 Submission (KW 49).
+- **05.12.2026 (23:59 Uhr):** Abgabefrist für Gameplay Testing Week 5.
+- **06.12.2026:** Vereinbarte Projekt-/Add-on-Deadline (insb. Asset-Team).
+- **09.12.2026 / 11.12.2026:** Prüfungstermine (Exam Group 1 & 2).
+
+### Maßnahmen bis zur nächsten Woche
+- Kritischen Tür-Bug (`assets#171`) sowie Gameplay-Befunde (`assets#157`,
+  `#174`, `#175`) priorisiert beheben und im Test KW 49 verifizieren.
+- Fehlenden Coding-Bericht (Sprint 5) nachverfolgen und
+  `Wochenbericht_5.pdf` bei Bedarf aktualisieren (`#213`).
+- Offene Quest-2-/3-Aufgaben (`#205`, `#206`, `#212`, `assets#173`),
+  Gebäudeplan (`#124`) und priorisierte Rest-Assets bis 06.12. abschließen.
+- Präsentation (`#96`), Product Cleanup (`#208`), Publikation (PR `#187`)
+  und Lizenzierung (`#142`) finalisieren.
+
+### Teams mit besonderem Klärungsbedarf
+- `coding-interactions`: Sprint-5-Bericht fehlt; dringender Tür-Fix
+  (`assets#171`), Quest-1-Befunde (`#157`) und Quest-2-Kompass (`#173`).
+- `asset-design`: Hohe Prüfungsauslastung bis 06.12.; enge Abstimmung zu
+  verbleibenden Quest-Assets und Integrations-Anpassungen mit Coding.
+- `recherche-publishing-courses`: Quest-2-Konfiguration (`orga#212`),
+  Commandblock-Recherche (`#5`) und fehlende Mitarbeit eines Mitglieds.
+- `builder`: Gebäudeplan (`#124`) für Quest 2 sowie offene Raum-Tickets
+  (`#180`, `#195`, `#198`, `#200`, `#201`, `#214`, `#215`).
