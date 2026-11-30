@@ -1,5 +1,6 @@
 ---
-theme: seriph
+theme: apple-basic
+colorSchema: light
 title: Projektpräsentation
 class: text-center
 transition: slide-left
