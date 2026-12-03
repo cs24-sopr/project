@@ -26,3 +26,25 @@ This is very much a draft
 <!--
 Inhalte aus ../../docs/content ergänzen.
 -->
+
+---
+
+# Infrastruktur und Betrieb
+
+**Arbeit in einer Github-Organisation**
+
+- Repositories für verschiedene Zwecke (Planung, Assets, ...)
+- Unterteilung der Mitglieder in "Teams"
+- Einfache Publikation von Inhalten (Pages, Releases)
+
+---
+
+# Infrastruktur und Betrieb
+
+**Der Minecraft-Server**
+
+- VPS (Virtual Private Server)
+- Minecraft als Docker-Container
+- Bash-Scripts für Backups und Releases
+
+---
