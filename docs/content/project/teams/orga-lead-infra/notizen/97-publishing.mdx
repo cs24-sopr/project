@@ -7,24 +7,24 @@ sidebar_position: 97
 ## Ausgangslage
 
 Issue [#97](https://github.com/cs24-sopr/project/issues/97) prüft, wie und auf
-welchen Plattformen der virtuelle Nachbau der DHSN Leipzig veröffentlicht
-werden kann. Diese Übersicht dient als Entscheidungsgrundlage für das
-Orga-Team.
+welchen Plattformen der virtuelle Nachbau der DHSN Leipzig (`DHSN-Craft`)
+veröffentlicht werden kann, und hält die getroffenen Festlegungen für Release,
+Lizenzierung und Plattformwahl fest.
 
-Rahmenbedingungen (Stand: 01.12.2026):
+Rahmenbedingungen und Festlegungen (Stand: 03.12.2026):
 
 - **Technik:** Minecraft: Bedrock Edition (`min_engine_version: [1, 26, 50]`
   bzw. Release `26.50`), Campus-Welt (`data/worlds/level/`), Behavior Pack
   (`@minecraft/server` `2.10.0`, `@minecraft/server-ui` `2.2.0`) und Resource
   Pack (Blockbench-Modelle/-Texturen).
-- **Betriebsmodell:** Nur ein herunterladbares Paket ohne eigenen Server oder
+- **Betriebsmodell:** Herunterladbares AddOn-Paket ohne eigenen Server oder
   Realm (0 EUR, keine laufende Server-Administration). Da Script-API-Packs
   versionsabhängig sind, gilt die Funktion für die getestete Version
   `1.26.50` / `26.50`.
-- **Export-Pipeline noch offen:** Aktuell existieren nur Welt-Backups
-  (`.tar.zst` ohne Packs) und ein Datapack-`.zip`. Die kombinierte
-  `.mcworld`/`.mctemplate`-Pipeline muss noch gebaut werden; erst dann steht
-  die finale Dateigröße fest (relevant für Limits wie 15 MB oder 20 MB).
+- **Release-Paket & Repository:** Bereitstellung über ein eigenes
+  Release-Repository mit `README` (Verweis auf die Dokumentation) sowie einem
+  Release-Workflow, der das vollständige AddOn als `.mcworld` und `.mctemplate`
+  über GitHub Releases ausliefert (Umsetzung: Jässin).
 - **Projektkontext & Zeitplan:** Nicht-kommerzielles Modulprojekt
   (`5CS-SOPR-50`), kein Gewerbe, deutschsprachige Zielgruppe. Prüfungen sind
   am **09.12.** und **11.12.2026**.
@@ -55,14 +55,15 @@ eigene UUIDs, `base_game_version`).
 | Windows PC | Ja | Doppelklick auf `.mcworld` / `.mctemplate` |
 | Android / iOS | Ja | Antippen, "Teilen -> Minecraft" oder Dateimanager |
 | Chromebook (ChromeOS) | Ja | Über Android-App (Google Play) |
-| macOS / Linux | Nein | Keine offizielle Minecraft: Bedrock Edition |
+| Linux | Mit Workaround | Keine offizielle Bedrock Edition, aber über Workaround nutzbar |
+| macOS | Nein | Keine offizielle Minecraft: Bedrock Edition |
 | Xbox | Nein (offiziell) | Nur instabile Drittanbieter-Workarounds |
 | PlayStation / Switch | Nein | Plattformseitig ohne Marketplace gesperrt |
 
 Ohne Server/Realm und ohne Marketplace (siehe
 [Minecraft Marketplace](#minecraft-marketplace-bedrock-store)) erreicht das
-Paket regulär **Windows, Android, iOS und Chromebooks**, nicht aber macOS,
-Linux oder Konsolen.
+Paket **Windows, Android, iOS, ChromeOS sowie Linux (mit Workaround)**, nicht
+aber macOS oder Konsolen.
 
 ---
 
@@ -82,25 +83,30 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 ### 2. Branding, Lizenz und Mitwirkende (Issue #142)
 
-- **Minecraft-Marke:** "Minecraft" nur als Sekundärtitel oder Beschreibung
-  nutzen; keine offiziellen Logos, geschützte Schriftarten oder das
-  Creeper-Gesicht in Icons, Bannern oder Thumbnails verwenden.
+- **Name & Minecraft-Marke:** Der Name **`DHSN-Craft`** bleibt bestehen.
+  "Minecraft" wird nur als Sekundärtitel oder Beschreibung genutzt; offizielle
+  Logos, geschützte Schriftarten oder das Creeper-Gesicht dürfen in Icons,
+  Bannern oder Thumbnails nicht verwendet werden.
 - **DHSN-Marke:** Nutzung von DHSN-Name, -Farben und -Logo mit Betreuerin bzw.
-  Hochschule abstimmen.
-- **Urheberrecht & Lizenz:** Vor öffentlicher Lizenzierung oder externen
-  Uploads ist das Einverständnis aller beteiligten Studierenden (Contributors)
-  einzuholen (Issue [#142](https://github.com/cs24-sopr/project/issues/142)).
-  Alle Assets müssen selbst erstellt oder rechtssicher lizenziert sein (keine
-  Mojang-Originaldateien); eine `LICENSE`-Datei gehört in die Public-Repos und
-  ins Release-Paket.
+  Justiziariat abstimmen.
+- **Urheberrecht & MIT-Lizenz:** Alle öffentlichen Repositories (`project`,
+  `dhsn-minecraft-assets`, `.github`) sowie die Release-Artefakte werden unter
+  der **MIT-Lizenz** veröffentlicht (Issue
+  [#142](https://github.com/cs24-sopr/project/issues/142)). Das Einverständnis
+  aller beteiligten Studierenden (Contributors) wird per Commit eingeholt
+  (Umsetzung: Lucas).
+- **Assets & Credits:** Alle Assets müssen selbst erstellt oder rechtssicher
+  lizenziert sein (keine Mojang-Originaldateien). Die Sounddatei
+  `resource_pack/sounds/intro_music.ogg` wird ausgetauscht, da die Herkunft
+  über Pixabay potenziell proprietär ist (Umsetzung: Rick). Zudem werden
+  Credits am Ende vorgesehen (Umsetzung: Lucas).
 
 :::warning
-**Handlungsbedarf beim aktuellen Logo (`DHSN-Craft`):**
+**Logo-Anpassung (`DHSN-Craft`):**
 `docs/static/img/dhsn_craft_logo.png` und `dhsn_craft_banner.png` nutzen den
 Minecraft-Logo-Schriftstil inklusive Creeper-Gesicht im "A" sowie
-DHSN-Designelemente. Das verstößt gegen die Minecraft-Markenregeln und führt
-auf Plattformen wie CurseForge zur Ablehnung. Vor externen Uploads oder einer
-Mojang-Anfrage müssen Logo und Banner neutral neu gestaltet werden.
+DHSN-Designelemente. Das Creeper-Motiv wird aus dem Logo entfernt (Abstimmung
+mit Tom durch Rick).
 :::
 
 ### 3. Hochschul-Marketing ("Constructed promotions")
@@ -243,55 +249,38 @@ Urheberrechtsverstößen, Werbung und Malware-Risiko ausgeschlossen.
 
 ---
 
-## Empfehlung und Entscheidungen für das Orga-Meeting
+## Festgelegtes Vorgehen und offene Umsetzung
 
 :::caution
 **Rechtliches Gate:** Kein offizielles DHSN-Marketing (`dhsn.de`, Social Media,
 Schnuppertage) ohne vorherige Freigabe durch Justiziariat und Mojang/Microsoft.
-Vor den Prüfungen am 09./11.12.2026 ist das zeitlich nicht mehr machbar.
 :::
 
-### Empfohlenes Vorgehen
-
-1. **Phase 1 - Bis zur Modulabgabe (09./11.12.2026):**
-   - Projekt klar als studentischen Leistungsnachweis führen (ohne offizielle
-     DHSN-Werbekampagne).
-   - Export-Pipeline für `.mcworld` (optional `.mctemplate` inkl.
-     `manifest.json`) mit eingebetteten Packs bauen und als **GitHub Release**
-     bereitstellen.
-   - Deutsche Produkt- und Installationsseite (Issue
-     [#139](https://github.com/cs24-sopr/project/issues/139)) mit
-     Download-Link, Version `1.26.50` / `26.50`, Gerätehinweisen und
-     Mojang-Disclaimer umsetzen.
-2. **Rechte und Branding klären (Issue [#142](https://github.com/cs24-sopr/project/issues/142)):**
-   - Zustimmung aller Contributors einholen, `LICENSE` in Repos und Release
-     hinterlegen, DHSN-Markennutzung mit der Betreuerin klären.
-   - Für externe Plattformen oder Mojang-Anfragen neutrales Logo/Banner ohne
-     Minecraft-Schriftstil und ohne Creeper-Gesicht erstellen.
-3. **Phase 2 - Optional nach Semesterende (nur nach Freigabe):**
-   - DHSN-Kanäle erst nach Justiziariat-/Mojang-Freigabe.
-   - Optional **CurseForge** (Englisch, neues 400x400-Icon; deckt bei Bedarf
-     per Sync auch MCPEDL ab) und **Planet Minecraft** (Link auf GitHub
-     Release).
-4. **Klare Absagen:** Kein Marketplace, kein Minecraft Education, kein Nexus
-   Mods, kein Modrinth.
-
-### Entscheidungsfragen für das Orga-Meeting
-
-:::info
-Die Beschlüsse zu Issue [#97](https://github.com/cs24-sopr/project/issues/97)
-werden im Orga-Meeting getroffen und im Decision Log festgehalten.
-:::
-
-1. **Scope & Übergabe:** Schließen wir das Projekt bis 09./11.12. rein als
-   Modulprojekt ohne DHSN-Marketing ab, und wer übergibt ggf. eine spätere
-   Nachnutzung an die Betreuerin?
-2. **Endgeräte:** Ist die Beschränkung auf Windows, Android, iOS und
-   Chromebooks (ohne Konsolen, macOS, Linux) für Orga-Team und Betreuerin ok?
-3. **Lizenz & Branding (`#142`):** Welche Lizenz wählen wir, wie holen wir die
-   Contributor-Zustimmung ein, und wer erstellt ein markenrechtskonformes
-   Logo/Banner?
-4. **Export-Artefakt:** Liefern wir `.mcworld`, `.mctemplate` oder beides, und
-   wer baut/testet die Export-Pipeline?
-5. **Phase 2:** Reichen GitHub Releases + Produktseite, oder sollen nach
-   Rechte-/Logo-Klärung auch CurseForge und Planet Minecraft gepflegt werden?
+1. **Release-Repository & Distribution (GitHub Releases + Doku):**
+   - Neues Release-Repository mit `README` (Verweis auf die Dokumentation) und
+     automatisiertem Release-Workflow.
+   - GitHub-Release des vollständigen AddOns sowohl als `.mcworld` als auch als
+     `.mctemplate` (**Jässin**).
+   - Installationsdokumentation (Issue
+     [#139](https://github.com/cs24-sopr/project/issues/139)) für **Windows,
+     Android, iOS, ChromeOS und Linux mit Workaround** inkl. Version `1.26.50`
+     / `26.50` und Mojang-Disclaimer (**Jässin**).
+2. **Lizenzierung, Assets & Credits (Issue [#142](https://github.com/cs24-sopr/project/issues/142)):**
+   - **MIT-Lizenz** in allen öffentlichen Repositories und Release-Paketen;
+     Zustimmung aller Contributors per Commit einholen (**Lucas**).
+   - Name `DHSN-Craft` bleibt bestehen; Logo ohne Creeper-Motiv anpassen
+     (Abstimmung mit Tom) und `resource_pack/sounds/intro_music.ogg`
+     austauschen (**Rick**).
+   - Credits am Ende des Projekts ergänzen (**Lucas**).
+3. **Weiteres Vorgehen & Ausblick nach Projektabschluss:**
+   - **Ansprechpartner für das weitere Vorgehen:** Lucas Hummitzsch und Rick
+     Omonsky.
+   - Rechtliche Klärung der Lizenzierung und Nutzung mit dem Justiziariat der
+     DHSN sowie mit Mojang.
+   - Nach Klärung von Rechten, Logo und Sound: Registrierung und
+     Veröffentlichung auf geeigneten AddOn-Plattformen (z. B. **CurseForge**
+     inkl. optionalem MCPEDL-Sync und **Planet Minecraft** mit Link auf GitHub
+     Releases), Bereitstellung auf der eigenen Projekt-Website sowie ggf.
+     spielbare Nutzung am Tag der offenen Tür.
+4. **Ausgeschlossene Kanäle:** Kein Minecraft Marketplace, kein Minecraft
+   Education, kein Nexus Mods, kein Modrinth.
