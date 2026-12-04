@@ -227,38 +227,81 @@ class: mc-rick
 <!-- Rick -->
 
 ---
-level: 2
 class: mc-rick
 ---
 
-## Agile Arbeitsweise
+# Agile Arbeitsweise
+
+- Warum Agil?
+  - Unklarheit bzgl. Anforderungen
+  - Notwendigkeit regelmäßiger Zwischenstände
+- unsere Umsetzung
+  - Elemente aus Scrum: Sprints, Backlog, Planung
+  - freie Umsetzung in Teams
+  - Vorgaben nur an Schnittstellen
+
+<!-- 
+freie Umsetzung: manche strenge Sprintplanung, andere nur Kanban
+
+Schnittstellen: -> Board
+-->
+
+---
+class: mc-rick
+---
+
+# Dokumentation
+
+<!-- TODO: this could each be supported by a screenshot and a highlight of the bullet list item -->
+- Zentrale Projektdokumentation in Markdown
+     - Richtlinien
+     - Notizen aus Arbeitspaketen
+     - <Link to="reporting" title="Status-" /> und Testberichte (+ Vorlagen)
+- Werkzeug: Docusaurus
+     - freie Software (MIT)
+     - JavaScript Projekt, unterstützt Einbindung von React Komponenten
+     - generiert HTML aus den Markdowndateien
 
 <!-- TODO -->
 
 ---
-level: 2
 class: mc-rick
 ---
 
-## Dokumentation
+# Project Board
 
-<!-- TODO -->
+- GitHub Feature "Projects"
+- Tabellen- und Boardansichten
+    - Team: Board
+    - Planung/Backlog: Tabelle
+- grundlegende Importierfunktionen
+
+<!-- 
+
+TODO: Sagt Lucas etwas zu unserer Sprintplanung? Ansonsten hier.
+
+Importierfunktion: Bindeglied der verschiedenen Repositories
+
+-->
 
 ---
-level: 2
 class: mc-rick
 ---
 
-## Project Board
+# GitHub allgemein
 
-<!-- TODO -->
+> Metadaten und Hyperlinks für Übersicht ohne feste Struktur
 
----
-level: 2
-class: mc-rick
----
+<!-- TODO:
+- reveal images (placed in public/)
+-->
 
-## GitHub: Überblick
+- Einschränkungen in Arbeit zwischen Repositories
+    - Board
+    - Tracking Tickets
+- teilweise Konventionen, teils konfigurierbare Einstellungen
+    - Pull-Requests: Squash statt nur Merge -> nachvollziehbares Git Log
+    - Issue Templates
 
 <!-- TODO -->
 
@@ -272,7 +315,6 @@ class: mc-jaessin
 <!-- Jässin -->
 
 ---
-level: 2
 class: mc-jaessin
 ---
 
@@ -283,7 +325,6 @@ class: mc-jaessin
 - Einfache Publikation von Inhalten (Pages, Releases)
 
 ---
-level: 2
 class: mc-jaessin
 ---
 
@@ -295,6 +336,7 @@ class: mc-jaessin
 
 ---
 class: mc-lucas
+routeAlias: reporting
 ---
 
 # Reporting
