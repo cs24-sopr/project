@@ -219,6 +219,7 @@ Abgrenzung der Rolle: Das Orga-/RI-Team gibt den organisatorischen Rahmen vor un
 
 ---
 layout: section
+class: mc-rick
 ---
 
 # Arbeitsweise und Werkzeuge
@@ -227,6 +228,7 @@ layout: section
 
 ---
 level: 2
+class: mc-rick
 ---
 
 ## Agile Arbeitsweise
@@ -235,6 +237,7 @@ level: 2
 
 ---
 level: 2
+class: mc-rick
 ---
 
 ## Dokumentation
@@ -243,6 +246,7 @@ level: 2
 
 ---
 level: 2
+class: mc-rick
 ---
 
 ## Project Board
@@ -251,6 +255,7 @@ level: 2
 
 ---
 level: 2
+class: mc-rick
 ---
 
 ## GitHub: Überblick
@@ -259,6 +264,7 @@ level: 2
 
 ---
 layout: section
+class: mc-jaessin
 ---
 
 # Infrastruktur und Betrieb
@@ -267,6 +273,7 @@ layout: section
 
 ---
 level: 2
+class: mc-jaessin
 ---
 
 **Arbeit in einer Github-Organisation**
@@ -277,6 +284,7 @@ level: 2
 
 ---
 level: 2
+class: mc-jaessin
 ---
 
 **Der Minecraft-Server**
