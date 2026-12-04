@@ -3,7 +3,7 @@ theme: apple-basic
 colorSchema: light
 title: DHSN-Craft - Projektpräsentation Orga
 class: mc-title-slide text-center
-transition: slide-left
+transition: mc-blocks
 fonts:
   sans: Space Grotesk
   mono: JetBrains Mono
