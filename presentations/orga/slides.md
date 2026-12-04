@@ -394,6 +394,7 @@ class: mc-lucas
 <!--
 Sprecher: Lucas
 Transparenter Blick auf die verbleibenden Restaufgaben nach dem Präsentationstermin am 09.12., insbesondere für ein sauberes öffentliches Release.
+Hinweis zu den Credits: In-Game-Credits wurden zwar abgestimmt, aber zeitlich bis zum 09.12. bewusst nicht mehr ins Add-on geschoben und werden stattdessen für das öffentliche Release nachgeholt.
 -->
 
 ---
