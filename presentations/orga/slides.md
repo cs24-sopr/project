@@ -428,5 +428,38 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Positiver Abschluss und Ausblick auf die weitere Nutzung von DHSN-Craft über das Modul hinaus. Danach Überleitung zu Fragen / nächstem Team (Inhalt / Story Design).
+Positiver Abschluss und Ausblick auf die weitere Nutzung von DHSN-Craft über das Modul hinaus.
+-->
+
+---
+class: mc-title-slide text-center
+---
+
+<img src="/dhsn-craft-logo.png" alt="DHSN-Craft Logo" class="w-16 h-16 mx-auto mb-2 object-contain" />
+
+# Vielen Dank!
+
+<div class="grid grid-cols-3 gap-4 max-w-2xl mx-auto mt-2">
+  <div class="mc-card mc-card-green py-3 px-4">
+    <div class="mc-card-title text-lg mb-1">6 Teams</div>
+    <div class="text-xs opacity-80">20 Studierende aus CS24-1</div>
+  </div>
+  <div class="mc-card mc-card-gold py-3 px-4">
+    <div class="mc-card-title text-lg mb-1">6 Wochen</div>
+    <div class="text-xs opacity-80">Von der Idee zum AddOn</div>
+  </div>
+  <div class="mc-card mc-card-dirt py-3 px-4">
+    <div class="mc-card-title text-lg mb-1">Open Source</div>
+    <div class="text-xs font-mono opacity-80">github.com/cs24-sopr</div>
+  </div>
+</div>
+
+<div class="flex flex-wrap justify-center gap-3 mt-6">
+  <span class="mc-badge mc-badge-green">Fragen &amp; Diskussion</span>
+  <span class="mc-badge">Weiter mit Team Inhalt / Story Design -&gt;</span>
+</div>
+
+<!--
+Sprecher: Lucas
+Kurze Verabschiedung, Einladung zu Rückfragen und direkte Überleitung an das nächste Team (Inhalt / Story Design).
 -->
