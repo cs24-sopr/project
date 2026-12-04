@@ -395,6 +395,11 @@ class: mc-lucas
 Sprecher: Lucas
 Transparenter Blick auf die verbleibenden Restaufgaben nach dem Präsentationstermin am 09.12., insbesondere für ein sauberes öffentliches Release.
 Hinweis zu den Credits: In-Game-Credits wurden zwar abgestimmt, aber zeitlich bis zum 09.12. bewusst nicht mehr ins Add-on geschoben und werden stattdessen für das öffentliche Release nachgeholt.
+Rechtliches / Minecraft-Veröffentlichung (aus Issue #97 & #142):
+- Pflicht-Disclaimer auf jeder Download-Seite: "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
+- Branding: "Minecraft" nur im Sekundärtitel; keine offiziellen Logos, geschützte Fonts oder Creeper-Gesicht in Icons/Bannern (daher Logo-Anpassung).
+- Assets & Lizenz: Keine Mojang-Originaldateien; alle Assets selbst erstellt oder rechtssicher lizenziert (daher Austausch von intro_music.ogg) + MIT-Zustimmung aller Contributors per Commit.
+- Hochschul-Marketing ("Constructed promotions"): Reine Semesterarbeit/Prüfung ist erlaubt; offizielles DHSN-Marketing (dhsn.de, Social Media, Tag der offenen Tür) ist ohne schriftliche Mojang-Erlaubnis untersagt. Dafür muss die DHSN (Justiziariat / Öffentlichkeitsarbeit) eine formelle Partnership-/License-Anfrage bei Mojang stellen und die DHSN-Marke freigeben.
 -->
 
 ---
