@@ -42,12 +42,12 @@ class: mc-lucas
 
 # Gliederung
 
-1. Einleitung (Lucas)
-2. Auftrag und Rolle im Projekt (Lucas)
-3. Arbeitsweise und Werkzeuge (Rick)
-4. Infrastruktur und Betrieb (Jässin)
-5. Reporting (Lucas)
-6. Ergebnisse, offene Punkte und Ausblick (Lucas)
+1. Einleitung
+2. Auftrag und Rolle im Projekt
+3. Arbeitsweise und Werkzeuge
+4. Infrastruktur und Betrieb
+5. Reporting
+6. Ergebnisse, offene Punkte und Ausblick
 
 <!--
 Sprecher: Lucas
