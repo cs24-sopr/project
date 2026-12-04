@@ -1,0 +1,286 @@
+---
+sidebar_position: 97
+---
+
+# 97. Veröffentlichungsmöglichkeiten
+
+## Ausgangslage
+
+Issue [#97](https://github.com/cs24-sopr/project/issues/97) prüft, wie und auf
+welchen Plattformen der virtuelle Nachbau der DHSN Leipzig (`DHSN-Craft`)
+veröffentlicht werden kann, und hält die getroffenen Festlegungen für Release,
+Lizenzierung und Plattformwahl fest.
+
+Rahmenbedingungen und Festlegungen (Stand: 03.12.2026):
+
+- **Technik:** Minecraft: Bedrock Edition (`min_engine_version: [1, 26, 50]`
+  bzw. Release `26.50`), Campus-Welt (`data/worlds/level/`), Behavior Pack
+  (`@minecraft/server` `2.10.0`, `@minecraft/server-ui` `2.2.0`) und Resource
+  Pack (Blockbench-Modelle/-Texturen).
+- **Betriebsmodell:** Herunterladbares AddOn-Paket ohne eigenen Server oder
+  Realm (0 EUR, keine laufende Server-Administration). Da Script-API-Packs
+  versionsabhängig sind, gilt die Funktion für die getestete Version
+  `1.26.50` / `26.50`.
+- **Release-Paket & Repository:** Bereitstellung über ein eigenes
+  Release-Repository mit `README` (Verweis auf die Dokumentation) sowie einem
+  Release-Workflow, der das vollständige AddOn als `.mcworld` und `.mctemplate`
+  über GitHub Releases ausliefert (Umsetzung: Jässin).
+- **Projektkontext & Zeitplan:** Nicht-kommerzielles Modulprojekt
+  (`5CS-SOPR-50`), kein Gewerbe, deutschsprachige Zielgruppe. Prüfungen sind
+  am **09.12.** und **11.12.2026**.
+
+---
+
+## Paketformat und Endgeräte
+
+| Format | Inhalt | Import | Eignung |
+| :--- | :--- | :--- | :--- |
+| `.mcaddon` | Nur Behavior + Resource Pack | Nutzende müssen Welt selbst anlegen | Allein ungeeignet (Campus fehlt) |
+| `.mcworld` | Welt inkl. `behavior_packs/` und `resource_packs/` | Doppelklick (Windows) bzw. Antippen/Import (Mobile) | Sehr gut für direkten Einstieg |
+| `.mctemplate` | Welt-Vorlage inkl. Packs und Root-`manifest.json` (`world_template`) | Erscheint unter "Neue Welt erstellen -> Vorlagen" | Sehr gut für wiederholbares Spielen und Versionsfixierung (`base_game_version`) |
+
+:::note
+In-Game-Exporte nehmen aktive Packs teilweise nicht physisch mit. Die
+Export-Pipeline muss `behavior_packs/` und `resource_packs/` direkt ins Archiv
+packen und über `world_behavior_packs.json` sowie `world_resource_packs.json`
+binden. Für `.mctemplate` reicht bloßes Umbenennen einer `.mcworld` nicht: Es
+braucht zwingend eine eigene Root-`manifest.json` (`"type": "world_template"`,
+eigene UUIDs, `base_game_version`).
+:::
+
+### Endgeräte bei reinem Datei-Download
+
+| Endgerät | Direkter Import | Hinweis |
+| :--- | :--- | :--- |
+| Windows PC | Ja | Doppelklick auf `.mcworld` / `.mctemplate` |
+| Android / iOS | Ja | Antippen, "Teilen -> Minecraft" oder Dateimanager |
+| Chromebook (ChromeOS) | Ja | Über Android-App (Google Play) |
+| Linux | Mit Workaround | Keine offizielle Bedrock Edition, aber über Workaround nutzbar |
+| macOS | Nein | Keine offizielle Minecraft: Bedrock Edition |
+| Xbox | Nein (offiziell) | Nur instabile Drittanbieter-Workarounds |
+| PlayStation / Switch | Nein | Plattformseitig ohne Marketplace gesperrt |
+
+Ohne Server/Realm und ohne Marketplace (siehe
+[Minecraft Marketplace](#minecraft-marketplace-bedrock-store)) erreicht das
+Paket **Windows, Android, iOS, ChromeOS sowie Linux (mit Workaround)**, nicht
+aber macOS oder Konsolen.
+
+---
+
+## Rechtliches, Branding und Lizenzen
+
+Unabhängig von der Plattform gelten die
+[Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines)
+sowie deutsches Urheber- und Markenrecht.
+
+### 1. Pflicht-Disclaimer
+
+Muss auf jeder Download-Seite und Plattform-Beschreibung sichtbar stehen:
+
+```text
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+```
+
+### 2. Branding, Lizenz und Mitwirkende (Issue #142)
+
+- **Name & Minecraft-Marke:** Der Name **`DHSN-Craft`** bleibt bestehen.
+  "Minecraft" wird nur als Sekundärtitel oder Beschreibung genutzt; offizielle
+  Logos, geschützte Schriftarten oder das Creeper-Gesicht dürfen in Icons,
+  Bannern oder Thumbnails nicht verwendet werden.
+- **DHSN-Marke:** Nutzung von DHSN-Name, -Farben und -Logo mit Betreuerin bzw.
+  Justiziariat abstimmen.
+- **Urheberrecht & MIT-Lizenz:** Alle öffentlichen Repositories (`project`,
+  `dhsn-minecraft-assets`, `.github`) sowie die Release-Artefakte werden unter
+  der **MIT-Lizenz** veröffentlicht (Issue
+  [#142](https://github.com/cs24-sopr/project/issues/142)). Das Einverständnis
+  aller beteiligten Studierenden (Contributors) wird per Commit eingeholt
+  (Umsetzung: Lucas).
+- **Assets & Credits:** Alle Assets müssen selbst erstellt oder rechtssicher
+  lizenziert sein (keine Mojang-Originaldateien). Die Sounddatei
+  `resource_pack/sounds/intro_music.ogg` wird ausgetauscht, da die Herkunft
+  über Pixabay potenziell proprietär ist (Umsetzung: Rick). Zudem werden
+  Credits am Ende vorgesehen (Umsetzung: Lucas).
+
+:::warning
+**Logo-Anpassung (`DHSN-Craft`):**
+`docs/static/img/dhsn_craft_logo.png` und `dhsn_craft_banner.png` nutzen den
+Minecraft-Logo-Schriftstil inklusive Creeper-Gesicht im "A" sowie
+DHSN-Designelemente. Das Creeper-Motiv wird aus dem Logo entfernt (Abstimmung
+mit Tom durch Rick).
+:::
+
+### 3. Hochschul-Marketing ("Constructed promotions")
+
+Mojang untersagt Unternehmen, Non-Profits und staatlichen Institutionen unter
+"Constructed promotions", Minecraft ohne schriftliche Erlaubnis als Werbe- oder
+Recruiting-Instrument für organisationsfremde Angebote zu nutzen. Das gilt auch,
+wenn die Welt kostenlos ist und von Studierenden gebaut wurde.
+
+| Szenario | Ohne Genehmigung | Einordnung |
+| :--- | :--- | :--- |
+| Interne Semesterarbeit / Prüfung | Erlaubt | Reine Lehre/Prüfung ohne öffentliche Vermarktung. |
+| Privates Fan-Projekt | Erlaubt | Campus-Nachbau aus eigenem Antrieb ohne Hochschul-Marketing. |
+| Öffentliches GitHub-Repo als Modulprojekt (Ist-Zustand) | Grauzone | Repos und GitHub Pages sind bereits `public`; als klarer Leistungsnachweis ohne DHSN-Werbekampagne risikoarm, aber sauber abzugrenzen. |
+| Offizielles DHSN-Marketing / Recruiting | Verboten | Bewerbung über `dhsn.de`, Social Media, Schnuppertage oder Pressemitteilungen erfordert vorab eine Genehmigung. |
+
+**Falls die DHSN das Projekt nach dem Semester fürs Marketing nutzen will:**
+Mojang prüft keine Einzelprojekte vorab juristisch; die Klärung muss über die
+**Duale Hochschule Sachsen (DHSN)** als staatliche Hochschule (Körperschaft des
+öffentlichen Rechts; Standort Leipzig hat keine eigene Rechtspersönlichkeit)
+mit Betreuerin, Justiziariat und Öffentlichkeitsarbeit erfolgen. Formelle
+Anfragen (Englisch) laufen über die in den
+[Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines)
+verlinkten Partnership-/License-Proposal-Wege (nicht über das reguläre
+Spieler-Supportformular; ergänzend gelten die
+[Microsoft Trademark Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks)).
+Anzugeben sind Institution/Ansprechperson, kostenloser Zweck, geplante Kanäle,
+Markenabgrenzung (inkl. Pflicht-Disclaimer und bereinigtem Logo),
+Zeitraum/Reichweite und Screenshots. Die Bearbeitung dauert Wochen und eine
+Freigabe für regionale Hochschulwerbung ist unwahrscheinlich; vor den
+Prüfungen am 09./11.12.2026 ist dieser Weg nicht mehr machbar.
+
+:::warning
+Diese Einordnung ersetzt keine rechtsverbindliche Prüfung durch das
+Justiziariat der Hochschule.
+:::
+
+---
+
+## Plattformvergleich
+
+### Gesamtübersicht
+
+| Plattform / Kanal | Bedrock-Format | Kosten | Login nötig | Sprache | Bewertung |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| GitHub Releases + Produktseite | `.mcworld` / `.mctemplate` (bis 2 GiB) | 0 EUR | Nein | Deutsch | Primärkanal (DHSN-Marketing erst nach Freigabe) |
+| CurseForge (+ optional MCPEDL-Sync) | `.mcworld` / `.mctemplate` / `.mcaddon` (bis 2 GB) | 0 EUR | Nein | Englisch Pflicht (+ DE) | Empfohlene Ergänzung (nach Rechte-/Logo-Klärung) |
+| Planet Minecraft (PMC) | Direkt bis 15 MB, sonst GitHub-Link | 0 EUR | Nein | Englisch üblich | Empfohlene Ergänzung |
+| MinecraftMaps.com | `.mcworld` / `.zip` / externer Link | 0 EUR | Nein | Englisch | Optional (Quest-Maps) |
+| MCPEDL (über CurseForge-Sync) | Hosting via CurseForge Authors Console | 0 EUR | Nein | Englisch | Bedingt geeignet (viel Werbung) |
+| ModBay | `.mcworld` / `.mctemplate` (direkt ca. 20 MB) | 0 EUR | Nein | Englisch | Niedrige Priorität |
+| Mobile-Apps (z. B. Kayen Works) | `.zip` / `.mcworld` (per E-Mail) | 0 EUR | Nein (App nötig) | Englisch | Niedrige Priorität (Werbung) |
+| itch.io | Alle (1 GB Web; mehr via `butler`) | 0 EUR | Nein | Deutsch möglich | Meist redundant zu GitHub |
+| GameBanana | `.mcworld` / `.mcaddon` (ca. 1,5 GB) | 0 EUR | Nein | Englisch | Kaum Bedrock-Relevanz |
+| Nexus Mods | `.mcworld` / `.mcaddon` | 0 EUR | Ja (alle Dateien) | Englisch | Ungünstig (Account-Zwang) |
+| Minecraft Marketplace | Ja (strenge QA) | Gewerbe / Vertrag | Microsoft-Konto | Mehrsprachig | Nicht umsetzbar |
+| Minecraft Education | `.mcworld` (EDU-kompatibel) | M365-EDU-Lizenz | Ja (EDU-Lizenz) | Englisch / lokalisiert | Ausgeschlossen |
+| Modrinth | Nein (nur Java Edition) | - | - | - | Technisch ausgeschlossen |
+
+### Relevante Kanäle im Detail
+
+#### GitHub Releases + Produkt-Website (Primärkanal)
+
+- **Quellen:** [GitHub Terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service),
+  [Release Quotas](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases#storage-and-bandwidth-quotas).
+- **Anforderungen:** Max. 2 GiB pro Asset, keine Mojang-Originaldateien,
+  echtes Software-/Mod-Repo; Produkt- und Installationsseite (Issue
+  [#139](https://github.com/cs24-sopr/project/issues/139)) mit
+  Download-Button, Version `1.26.50` / `26.50`, Gerätehinweisen und
+  Mojang-Disclaimer; `LICENSE` + Contributor-Zustimmung (`#142`).
+- **Vorteile:** Infrastruktur bereits vorhanden, 0 EUR, deutschsprachig,
+  werbefrei, sofort ohne externe Moderation nutzbar, kein Login für
+  Interessierte.
+- **Nachteile:** Keine eigene Suchplattform-Reichweite; Export-Pipeline muss
+  noch gebaut werden; manueller Datei-Import.
+
+#### CurseForge (Minecraft Bedrock, inkl. MCPEDL-Sync)
+
+- **Quellen:** [Overwolf Legal Hub](https://legal.overwolf.com/),
+  [CurseForge Moderation Policies](https://support.curseforge.com/en/support/solutions/articles/9000197281-project-moderation-policies),
+  [CurseForge Authors Console](https://authors.curseforge.com/).
+- **Anforderungen:** Kostenloser Author-Account, englische Primärbeschreibung
+  Pflicht (DE ergänzbar), quadratisches Logo (**genau 400x400 px** PNG ohne
+  Mojang-/Creeper-Motive), verbindliche Lizenz, direktes Datei-Hosting bis
+  2 GB (**externe Download-Links sind verboten**), manuelle Moderation.
+  Projekt-Links (GitHub/Wiki) gehören in die Metadatenfelder; persönliche
+  Websites/Cross-Hosting-Links nur ans Seitenende.
+- **Vorteile:** Seriöseste große Bedrock-Plattform ohne aggressive Werbung,
+  kein Download-Login, gute Auffindbarkeit; paralleles Hosting neben GitHub
+  erlaubt. Bei Bedarf lässt sich **MCPEDL** (ebenfalls Overwolf) über die
+  Authors Console direkt mit synchronisieren.
+- **Nachteile:** Englisch Pflicht, neues 400x400-Icon und geklärte
+  Contributor-Rechte nötig, Moderationsprüfung.
+
+#### Planet Minecraft (PMC)
+
+- **Quellen:** [Planet Minecraft Rules](https://www.planetminecraft.com/rules/).
+- **Anforderungen:** Kostenloser Account, Original-Map, Screenshots, keine
+  Ad-Shortener/Paywalls. Direktupload max. **15 MB**; darüber ist ein direkter
+  externer Download-Link (z. B. auf GitHub Releases) erlaubt.
+- **Vorteile:** Große Community für Architektur-/Real-Life-Nachbauten, gute
+  Google-Sichtbarkeit, kaum Wartungsaufwand durch GitHub-Link.
+- **Nachteile:** 15-MB-Direktlimit, englischsprachig, Publikum stärker
+  Java-orientiert.
+
+#### Minecraft Marketplace (Bedrock Store)
+
+- **Quellen:** [Minecraft Partner Program](https://www.minecraft.net/en-us/partner),
+  Minecraft Usage Guidelines.
+- **Prüfung auf Hochschul-Programme:** Es gibt **kein offenes
+  Self-Service-Programm für Hochschulen**. Das Partner Program ist kommerziell
+  (Gewerbe/Steuerdaten, Microsoft Partner Center, bestehendes Portfolio,
+  Umsatzbeteiligung über Minecoins). Die kostenlose "Education Collection" im
+  Marketplace entsteht nur über direkte Microsoft-Partnerschaften oder
+  kommerzielle Partnerstudios (mit Verträgen, Budget und allgemeinem
+  Bildungs-Curriculum).
+- **Anforderungen:** Kommerzieller Partnerstatus, Marketing-Assets (Key Art,
+  Trailer), strenge mehrstufige Plattform-QA (Mobile + Konsolen); kostenlose
+  Einzel-Maps und Hochschulwerbung sind ohne Sondervertrag nicht zulässig.
+- **Vorteile:** Einziger In-Game-Kanal inkl. Xbox, PlayStation und Switch.
+- **Nachteile:** Ohne Gewerbe, Portfolio, Budget und langen Vorlauf im
+  Modulprojekt nicht umsetzbar.
+
+### Weitere geprüfte und ausgeschlossene Plattformen
+
+| Plattform | Anforderungen & Quelle | Vorteile | Nachteile / Ausschlussgrund |
+| :--- | :--- | :--- | :--- |
+| [MinecraftMaps.com](https://www.minecraftmaps.com/) | Getestete Original-Map (`.mcworld`/`.zip`), saubere Links (keine Ad-Shortener), Moderation | Auf fertige Spiel-/Quest-Welten spezialisiert, kein Login | Schwerpunkt Java, Bedrock kleiner, Englisch |
+| [MCPEDL](https://mcpedl.com/) | Teil von Overwolf; Upload/Hosting nur noch über CurseForge Authors Console, mind. 3 Screenshots | Sehr große Bedrock-Reichweite; per CurseForge-Sync mitnehmbar | Stark werbelastig (unseriös im Hochschulkontext), international/Englisch |
+| [ModBay](https://modbay.org/rules) | Account, Version/Kategorie/Cover, Direktupload ca. 20 MB (darüber externer Link), Moderation | Bedrock-fokussiert, aufgeräumter als MCPEDL | Geringe Reichweite, Englisch, extra Pflege |
+| [Kayen Works](https://kayenworks.com/) ("Addons for Minecraft") | Einreichung `.zip`/`.mcworld` per E-Mail (`addons@kayenworks.com`), jugendfrei | 1-Tap-Import auf Android/iOS | Stark werbefinanziert, keine Aufnahmegarantie, wenig Kontrolle |
+| [itch.io](https://itch.io/docs/legal/terms) | Account, 1 GB Web-Limit (mehr via `butler`/Support), EULA | Werbefrei, deutsch möglich, kein Login, CLI-Upload | Kaum Minecraft-Reichweite, redundant zu GitHub + Produktseite |
+| [GameBanana](https://gamebanana.com/wikis?name=Rules) | Account, Rollen-Credits, ca. 1,5 GB Limit (WIP 200 MB) | Etabliert, kostenlos ohne Login | Bedrock ist dort kleine Nische, Englisch |
+| [Nexus Mods](https://help.nexusmods.com/article/28-file-submission-guidelines) | Account, Credits, **AI-Disclosure-Pflicht** | Bekannte Plattform, kein Dateilimit | **Account-Zwang für alle Downloads** + Speed-Limit im Free-Tarif |
+| [Minecraft Education](https://education.minecraft.net/) | M365-EDU-Konto / Partnership Proposal, Unterrichtsplan (PDF), abweichende Bedrock-/Script-API-Version | Offizieller Schulrahmen | **Ausgeschlossen:** Spielende brauchen eine bezahlte M365-EDU-Lizenz; reguläre Bedrock-Spielende können nicht mitspielen |
+| Modrinth | Nur Minecraft: Java Edition | - | **Technisch ausgeschlossen:** Kein Support für `.mcworld` / `.mctemplate` / `.mcaddon` |
+
+Unseriöse Repost-/Scraper-Seiten (z. B. 9Minecraft, MinecraftSix) werden wegen
+Urheberrechtsverstößen, Werbung und Malware-Risiko ausgeschlossen.
+
+---
+
+## Festgelegtes Vorgehen und offene Umsetzung
+
+:::caution
+**Rechtliches Gate:** Kein offizielles DHSN-Marketing (`dhsn.de`, Social Media,
+Schnuppertage) ohne vorherige Freigabe durch Justiziariat und Mojang/Microsoft.
+:::
+
+1. **Release-Repository & Distribution (GitHub Releases + Doku):**
+   - Neues Release-Repository mit `README` (Verweis auf die Dokumentation) und
+     automatisiertem Release-Workflow.
+   - GitHub-Release des vollständigen AddOns sowohl als `.mcworld` als auch als
+     `.mctemplate` (**Jässin**).
+   - Installationsdokumentation (Issue
+     [#139](https://github.com/cs24-sopr/project/issues/139)) für **Windows,
+     Android, iOS, ChromeOS und Linux mit Workaround** inkl. Version `1.26.50`
+     / `26.50` und Mojang-Disclaimer (**Jässin**).
+2. **Lizenzierung, Assets & Credits (Issue [#142](https://github.com/cs24-sopr/project/issues/142)):**
+   - **MIT-Lizenz** in allen öffentlichen Repositories und Release-Paketen;
+     Zustimmung aller Contributors per Commit einholen (**Lucas**).
+   - Name `DHSN-Craft` bleibt bestehen; Logo ohne Creeper-Motiv anpassen
+     (Abstimmung mit Tom) und `resource_pack/sounds/intro_music.ogg`
+     austauschen (**Rick**).
+   - Credits am Ende des Projekts ergänzen (**Lucas**).
+3. **Weiteres Vorgehen & Ausblick nach Projektabschluss:**
+   - **Ansprechpartner für das weitere Vorgehen:** Lucas Hummitzsch und Rick
+     Omonsky.
+   - Rechtliche Klärung der Lizenzierung und Nutzung mit dem Justiziariat der
+     DHSN sowie mit Mojang.
+   - Nach Klärung von Rechten, Logo und Sound: Registrierung und
+     Veröffentlichung auf geeigneten AddOn-Plattformen (z. B. **CurseForge**
+     inkl. optionalem MCPEDL-Sync und **Planet Minecraft** mit Link auf GitHub
+     Releases), Bereitstellung auf der eigenen Projekt-Website sowie ggf.
+     spielbare Nutzung am Tag der offenen Tür.
+4. **Ausgeschlossene Kanäle:** Kein Minecraft Marketplace, kein Minecraft
+   Education, kein Nexus Mods, kein Modrinth.
