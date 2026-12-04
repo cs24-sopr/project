@@ -318,21 +318,58 @@ class: mc-jaessin
 class: mc-jaessin
 ---
 
-<div class="mc-card-title">Arbeit in einer Github-Organisation</div>
+# Arbeit in einer Github-Organisation
 
 - Repositories für verschiedene Zwecke (Planung, Assets, ...)
 - Unterteilung der Mitglieder in "Teams"
 - Einfache Publikation von Inhalten (Pages, Releases)
 
+
+<div class="mc-card mc-card-gold text-center py-2 px-4">
+  <div class="flex">
+    <img src="/gh-org.png" alt="GH Organization" class="h-60 mx-auto mb-3 object-contain" />
+    <img src="/gh-teams.png" alt="GH Teams" class="h-60 mx-auto mb-3 object-contain" />
+  </div>
+</div>
+
 ---
 class: mc-jaessin
 ---
 
-<div class="mc-card-title">Der Minecraft-Server</div>
+# Releases und Actions
 
-- VPS (Virtual Private Server)
-- Minecraft als Docker-Container
-- Bash-Scripts für Backups und Releases
+<div class="mc-card mc-card-gold text-center py-2 px-4 mb-4">
+  <div class="flex">
+    <img src="/gh-releases.png" alt="GH Releases" class="h-60 mx-auto mb-3 object-contain" />
+    <img src="/gh-actions.png" alt="GH Actions" class="h-60 mx-auto mb-3 object-contain" />
+  </div>
+</div>
+
+- Versionskontrolle und Überblick mithilfe von Releases
+- Github Action Worldflows zur Automatisierung
+
+---
+class: mc-jaessin
+---
+
+# Der Minecraft-Server
+
+<div class="flex gap-x-6">
+  <ul>
+    <li>VPS (Virtual Private Server)</li>
+    <li>Betriebssystem: Ubuntu Server</li>
+    <li>Minecraft in Form eines Docker-Containers</li>
+    <li>Bash-Scripts für Backups und Releases</li>
+    <li>Github Action Worldflows zur Automatisierung (<code>gh</code>-CLI)</li>
+  </ul>
+  <div class="mc-card mc-card-gold text-center py-2 px-4 mb-4">
+    <div class="flex">
+      <img src="/server-cmd.png" alt="Server CMD" class="h-85 mx-auto mb-3 object-contain" />
+    </div>
+  </div>
+</div>
+
+
 
 ---
 class: mc-lucas
