@@ -28,7 +28,7 @@ fonts:
 </div>
 
 <div class="mt-5 text-base opacity-80">
-  Jässin Aouani, Lucas Hummitzsch, Rick Robert Uwe Omonsky
+  Jässin Aouani, Lucas Hummitzsch, Rick Omonsky
 </div>
 
 <!--
