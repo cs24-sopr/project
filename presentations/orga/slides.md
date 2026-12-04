@@ -276,7 +276,7 @@ level: 2
 class: mc-jaessin
 ---
 
-**Arbeit in einer Github-Organisation**
+<div class="mc-card-title">Arbeit in einer Github-Organisation</div>
 
 - Repositories für verschiedene Zwecke (Planung, Assets, ...)
 - Unterteilung der Mitglieder in "Teams"
@@ -287,7 +287,7 @@ level: 2
 class: mc-jaessin
 ---
 
-**Der Minecraft-Server**
+<div class="mc-card-title">Der Minecraft-Server</div>
 
 - VPS (Virtual Private Server)
 - Minecraft als Docker-Container
