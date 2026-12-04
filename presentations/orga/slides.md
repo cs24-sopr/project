@@ -1,47 +1,221 @@
 ---
-theme: apple-basic # see https://github.com/slidevjs/themes/tree/main/packages/theme-apple-basic#slidevtheme-apple-basic
+theme: apple-basic
 colorSchema: light
-title: Projektpräsentation
+title: DHSN-Craft - Projektpräsentation Orga
+class: mc-title-slide text-center
 transition: slide-left
-layout: intro
-hideInToc: true
+fonts:
+  sans: Space Grotesk
+  mono: JetBrains Mono
+  custom: Pixelify Sans
+  weights: '400,500,600,700'
 ---
 
-<!-- TODO: slide numbers, 
-- apple-basic doesn't provide em 
-- either we use a different theme or this: https://sli.dev/builtin/components#slidecurrentno
--->
+# DHSN-Craft
 
-# Projektpräsentation
+<img src="/dhsn-craft-logo.png" alt="DHSN-Craft Logo" class="w-24 h-24 mx-auto mb-3 object-contain" />
 
-<!-- TODO: module abbrev., our team name -->
-
-Unsere Arbeit im Überblick | Alice, Bob, Rick Omonsky
-
-<!-- Lucas  -->
-
-<div class="absolute bottom-10">
-  <span class="font-700">
-    {{ new Date().toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }) }}
-  </span>
+<div class="mc-card mc-card-green max-w-2xl mx-auto mt-1">
+  <div class="text-xl font-600">
+    Abschlusspräsentation - Team Organisation, Leitung und Infrastruktur
+  </div>
 </div>
 
+<div class="flex flex-wrap justify-center gap-3 mt-5">
+  <span class="mc-badge mc-badge-green">Softwareprojekt CS24-1</span>
+  <span class="mc-badge">DHSN Leipzig</span>
+  <span class="mc-badge">09.12.2026</span>
+</div>
+
+<div class="mt-5 text-base opacity-80">
+  Jässin Aouani, Lucas Hummitzsch, Rick Robert Uwe Omonsky
+</div>
+
+<!--
+Sprecher: Lucas
+Begrüßung, kurze Vorstellung des Projekts DHSN-Craft und des Orga-Teams (als erstes der sechs Teams).
+-->
+
 ---
-hideInToc: true
+class: mc-lucas
 ---
 
-# Inhalt
+# Gliederung
 
-<Toc maxDepth=1 />
+1. Einleitung (Lucas)
+2. Auftrag und Rolle im Projekt (Lucas)
+3. Arbeitsweise und Werkzeuge (Rick)
+4. Infrastruktur und Betrieb (Jässin)
+5. Reporting (Lucas)
+6. Ergebnisse, offene Punkte und Ausblick (Lucas)
 
-<!-- Lucas  -->
+<!--
+Sprecher: Lucas
+Kurzer Überblick über die Struktur der Orga-Präsentation und die Aufteilung auf die drei Teammitglieder.
+-->
 
 ---
-layout: section
+class: mc-lucas
 ---
 
-# Auftrag und Rolle im Projekt
-<!-- irgendein subtitle?  -->
+# Einleitung: Warum das Projekt?
+
+<div class="grid grid-cols-12 gap-6 mt-4 items-center">
+<div class="col-span-7">
+
+- Virtueller Nachbau der DHSN Leipzig als interaktives Minecraft-Erlebnis
+- Campus, Räume und Labore erkunden, Dozierende als NPCs treffen
+- Studiengänge spielerisch über Quests und Minispiele kennenlernen
+- Ziel: Bekanntheitsgrad steigern und Studieninteressierte erreichen
+
+</div>
+<div class="col-span-5">
+  <!-- TODO Lucas: In-Game-Screenshot einfügen -->
+  <div class="mc-card mc-card-gold text-center py-10 px-4">
+    <div class="border-2 border-dashed border-[#7d5738] p-6 bg-[#f4f3ec]">
+      <div class="font-bold text-base mb-2">Platzhalter: Screenshot</div>
+      <div class="text-sm opacity-80">
+        In-Game-Ansicht des nachgebauten DHSN-Campus (z. B. Hauptgebäude oder Labor)
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!--
+Sprecher: Lucas
+Motivation des Gesamtprojekts: Die DHSN am Standort Leipzig virtuell erlebbar machen, Hemmschwellen abbauen und bei Studieninteressierten sowie z. B. am Tag der offenen Tür Interesse wecken.
+-->
+
+---
+class: mc-lucas
+---
+
+# Einleitung: Warum Minecraft Bedrock?
+
+<div class="grid grid-cols-5 gap-3 mt-3">
+  <div class="mc-team-tile text-center">
+    <div class="mc-team-name">Windows</div>
+    <div class="mc-team-meta">Nativ</div>
+  </div>
+  <div class="mc-team-tile text-center">
+    <div class="mc-team-name">Android</div>
+    <div class="mc-team-meta">Nativ</div>
+  </div>
+  <div class="mc-team-tile text-center">
+    <div class="mc-team-name">iOS</div>
+    <div class="mc-team-meta">Nativ</div>
+  </div>
+  <div class="mc-team-tile text-center">
+    <div class="mc-team-name">ChromeOS</div>
+    <div class="mc-team-meta">Nativ</div>
+  </div>
+  <div class="mc-team-tile text-center">
+    <div class="mc-team-name">Linux</div>
+    <div class="mc-team-meta">Workaround</div>
+  </div>
+</div>
+
+<div class="grid grid-cols-2 gap-5 mt-4">
+<div class="mc-card mc-card-green">
+<div class="mc-card-title">Zielgruppe & Einstieg</div>
+
+- Hohe Bekanntheit bei Studieninteressierten
+- Niedrige Einstiegshürde ohne technisches Vorwissen
+- Vorhandene Erfahrung in der Seminargruppe
+
+</div>
+<div class="mc-card mc-card-dirt">
+<div class="mc-card-title">Verteilung als AddOn</div>
+
+- Eigenständiges Paket (`.mcworld` und `.mctemplate`)
+- Keine manuelle Modloader-Installation nötig
+
+</div>
+</div>
+
+<div class="flex items-center justify-center gap-3 mt-4 text-sm">
+  <span class="mc-badge mc-badge-green">1. Download (.mcworld / .mctemplate)</span>
+  <span class="font-bold">-&gt;</span>
+  <span class="mc-badge">2. Direktimport in Bedrock</span>
+  <span class="font-bold">-&gt;</span>
+  <span class="mc-badge mc-badge-green">3. Sofort spielbar</span>
+</div>
+
+<!--
+Sprecher: Lucas
+Begründung der Technologiewahl: Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten. Ein AddOn lässt sich ohne manuelle Modloader-Installation direkt importieren.
+-->
+
+---
+class: mc-lucas
+---
+
+# Auftrag und Rolle: Projektstruktur
+
+6 Teams mit insgesamt 20 Teilnehmenden:
+
+<div class="grid grid-cols-3 gap-4 mt-4">
+  <div class="mc-team-tile is-orga">
+    <div class="mc-team-name">Organisation</div>
+    <div class="mc-team-meta">3 Personen<br/>Leitung, Infrastruktur, RI</div>
+  </div>
+  <div class="mc-team-tile">
+    <div class="mc-team-name">Inhalt / Story Design</div>
+    <div class="mc-team-meta">3 Personen<br/>Quests, Dialoge, Handlung</div>
+  </div>
+  <div class="mc-team-tile">
+    <div class="mc-team-name">Recherche</div>
+    <div class="mc-team-meta">3 Personen<br/>Studiengänge, Publishing</div>
+  </div>
+  <div class="mc-team-tile">
+    <div class="mc-team-name">Bauen</div>
+    <div class="mc-team-meta">3 Personen<br/>Campus-Nachbau</div>
+  </div>
+  <div class="mc-team-tile">
+    <div class="mc-team-name">Asset-Design</div>
+    <div class="mc-team-meta">4 Personen<br/>Modelle, Texturen, Sounds</div>
+  </div>
+  <div class="mc-team-tile">
+    <div class="mc-team-name">Implementierung</div>
+    <div class="mc-team-meta">4 Personen<br/>Code, Quests, Logik</div>
+  </div>
+</div>
+
+<!--
+Sprecher: Lucas
+Einordnung unseres Teams in die Gesamtstruktur der Seminargruppe CS24-1. Alle Fachteams arbeiten eigenständig an ihrem Produktteil.
+-->
+
+---
+class: mc-lucas
+---
+
+# Auftrag und Rolle: Team Organisation & RI
+
+<div class="grid grid-cols-2 gap-6 mt-4">
+<div class="mc-card mc-card-green">
+<div class="mc-card-title">Aufgabenpaket Team Organisation</div>
+
+- Entscheidungen herbeiführen und dokumentieren
+- Werkzeuge, Richtlinien und Entwicklungs-Server bereitstellen
+- Export und Bereitstellung des Bedrock AddOns zum Download
+- Teams beim Einhalten von Meilensteinen und Deadlines unterstützen
+
+</div>
+<div class="mc-card mc-card-dirt">
+<div class="mc-card-title">Querschnittsaufgabe RI</div>
+
+- Gesamtüberblick über Arbeitspakete, Schnittstellen, Abhängigkeiten und Risiken
+- Moderation und Integration, ohne fachliche Anforderungen der anderen Teams selbst zu schreiben
+
+</div>
+</div>
+
+<!--
+Sprecher: Lucas
+Abgrenzung der Rolle: Das Orga-/RI-Team gibt den organisatorischen Rahmen vor und hält Schnittstellen zwischen den sechs Teams zusammen, übernimmt aber nicht die fachliche Detailarbeit der anderen Teams.
+-->
 
 ---
 layout: section
@@ -112,18 +286,133 @@ level: 2
 - Bash-Scripts für Backups und Releases
 
 ---
-layout: section
+class: mc-lucas
 ---
 
 # Reporting
 
-<!-- Lucas -->
+<div class="grid grid-cols-2 gap-5 mt-1">
+<div class="mc-card mc-card-green py-3 px-4">
+<div class="mc-card-title text-base mb-1.5">Wöchentliche Statusberichte (KW 44 bis KW 48)</div>
+
+- Vorlage von Word/Opal in Markdown (`.mdx`) überführt für versionierte Pflege per PR
+- Vorbefüllung aus GitHub Issues (CLI/Skill) und automatischer PDF-Export (`Wochenbericht_1.pdf` bis `5.pdf`)
+- Wöchentliche Konsolidierung als RI-Gesamtbericht
+
+</div>
+<div class="mc-card mc-card-dirt py-3 px-4">
+<div class="mc-card-title text-base mb-1.5">Laufende Abstimmung</div>
+
+- Regelmäßige gemeinsame Meetings und direkte Rücksprachen mit den Teams
+- Aktives Nachhaken bei fehlenden Zuarbeiten, Blockern und offenen Schnittstellen
+
+</div>
+</div>
+
+<div class="mc-card mt-2.5 py-1.5 px-3 flex justify-center">
+
+```mermaid {scale: 0.72}
+flowchart LR
+  A["GitHub Issues & Team-PRs"] --> B["CLI-Vorbefüllung (.mdx)"]
+  B --> C["RI-Konsolidierung"]
+  C --> D["PDF-Export"]
+  D --> E["Versand an Betreuerin"]
+```
+
+</div>
+
+<!--
+Sprecher: Lucas
+Vorstellen, wie das wöchentliche Reporting funktioniert hat: Team-Updates am Wochenende, RI-Konsolidierung und PDF-Export für die Betreuerin sowie direktes Nachsteuern bei Blockern (z. B. fehlenden Zuarbeiten oder kritischen Bugs).
+-->
 
 ---
-layout: section
+class: mc-lucas
 ---
 
-# Ergebnisse, offene Punkte und Ausblick
+# Ergebnisse: Herausforderungen und Lessons Learned
 
+<div class="mc-card mc-card-gold mt-4">
 
+- **GitHub Projects funktional zu einfach:** Eingeschränktes Cross-Repo-Linking erforderte manuelle Tracking-Tickets; künftig mächtigeren Issue-Tracker wählen
+- **Uneinheitliche Dokumentationsstruktur:** Bei ca. 3 Monaten Laufzeit schwer vollständig zu vereinheitlichen; manche Teams pflegten eigene Dokus
+- **Frühere Klärung der Lizenzierung:** Open-Source-Lizenz, Fremdassets und DHSN-Inhalte künftig bereits zu Projektbeginn rechtlich prüfen
 
+</div>
+
+<!--
+Sprecher: Lucas
+Ehrliche Reflexion über die größten organisatorischen Hürden während der Projektlaufzeit und was wir bei einem nächsten Projekt anders aufsetzen würden.
+-->
+
+---
+class: mc-lucas
+---
+
+# Offene Punkte und weiteres Vorgehen
+
+<div class="mb-4 mt-1">
+  <span class="mc-badge mc-badge-green">Ansprechpartner nach Projektabschluss: Lucas Hummitzsch und Rick Omonsky</span>
+</div>
+
+<div class="grid grid-cols-3 gap-4 mt-3">
+<div class="mc-card mc-card-green">
+<div class="mc-card-title">06.12.2026: Add-on-Deadline</div>
+
+- Finale Gameplay-Tests abschließen
+- Letzte Bugfixes zusammenführen
+- Spielbaren Stand einfrieren
+
+</div>
+<div class="mc-card mc-card-gold">
+<div class="mc-card-title">09.12.2026: Prüfung</div>
+
+- Abschlusspräsentation (08:45 - 09:30 Uhr)
+- Team Orga präsentiert als erstes Team
+- Ergebnisse & Ausblick vorstellen
+
+</div>
+<div class="mc-card mc-card-dirt">
+<div class="mc-card-title">Danach: Öffentliches Release</div>
+
+- MIT-Zustimmungen per Commit einholen
+- Logo (ohne Creeper) & `intro_music.ogg` finalisieren
+- Credits & Release-Repo bereitstellen
+- Justiziariat (DHSN) & Mojang klären
+
+</div>
+</div>
+
+<!--
+Sprecher: Lucas
+Transparenter Blick auf die verbleibenden Restaufgaben nach dem Präsentationstermin am 09.12., insbesondere für ein sauberes öffentliches Release.
+-->
+
+---
+class: mc-lucas
+---
+
+# Weitere Ideen und Fazit
+
+<div class="grid grid-cols-2 gap-6 mt-4">
+<div class="mc-card mc-card-dirt">
+<div class="mc-card-title">Weitere Ideen</div>
+
+- Registrierung und Veröffentlichung auf gängigen AddOn-Plattformen
+- Bereitstellung zum Download auf der eigenen Projekt-Website
+- Spielbare Präsentation beim Tag der offenen Tür der DHSN Leipzig
+
+</div>
+<div class="mc-card mc-card-green">
+<div class="mc-card-title">Fazit</div>
+
+- Zusammenarbeit über alle 6 Teams hinweg lief sehr gut
+- Hohe Motivation in der Seminargruppe und sichtbare Fortschritte bis zum lauffähigen Produkt
+
+</div>
+</div>
+
+<!--
+Sprecher: Lucas
+Positiver Abschluss und Ausblick auf die weitere Nutzung von DHSN-Craft über das Modul hinaus. Danach Überleitung zu Fragen / nächstem Team (Inhalt / Story Design).
+-->
