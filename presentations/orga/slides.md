@@ -369,7 +369,36 @@ class: mc-jaessin
   </div>
 </div>
 
+---
+class: mc-jaessin
+---
 
+# Der Minecraft-Server
+
+<div class="flex gap-x-6 justify-between">
+  <ul> 
+    <li>Port für MC-Bedrock: 19132</li>
+    <li>DNS-Record mit der Server-IP</li>
+    <li>Firewallrichtlinie beim VPS-Anbieter</li>
+  </ul>
+  <div class="mc-card mc-card-gold text-center py-2 px-4 mb-4">
+    <div class="">
+      <img src="/mc-config.png" alt="MC Config" class="h-42 mx-auto mb-3 object-contain" />
+    </div>
+  </div>
+</div>
+
+<div class="mc-card mc-card-gold text-center py-1 px-4 mb-2">
+  <div class="">
+    <img src="/firewall.png" alt="Firewall" class="h-35 mx-auto mb-3 object-contain" />
+  </div>
+</div>
+
+---
+class: mc-jaessin
+---
+
+# CI/CD (Automatisierung)
 
 ---
 class: mc-lucas
