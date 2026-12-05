@@ -4,52 +4,125 @@ sidebar_label: KW 49
 
 # Gameplay-Test-Report: KW 49
 
-- **Datum:** 2026-12-03
-- **Tester:** [Name]
-- **Getesteter Stand:** [Release-Tag / Commit]
+- **Datum:** 2026-12-05 (8:54 Uhr)
+- **Tester:** [Lisa]
+- **Getesteter Stand:** [Release-Tag 2026.12.05.0400]
 
 ### 1. Umfang
 
 - **Relevante Änderungen vorhanden?**
-  - [ ] Ja
+  - [x] Ja
   - [ ] Nein, Test entfällt (kurze Begründung)
-- **Geprüfte Änderungen / Storys:** [Liste mit Issue-Refs, z. B. `coding#45`,
-  `builder#12`]
+- **Geprüfte Änderungen / Storys:** 
+  - asset#176
+  - asset#183
+  - coding#181
+  - coding#139
 
 ### 2. Testergebnis
 
 | ID | Bereich / Story | Erwartetes Verhalten | Ergebnis | Schweregrad | Geöffnetes Issue |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| T1 | [z. B. Interaktion mit NPC] | [Erwartung] | bestanden / fehlgeschlagen / blockiert | Low / Medium / High / Urgent | `coding#45` (neu / bereits vorhanden) |
+| T1 | Start der Erweiterung | Aufwachen im Haus, Orientierung | bestanden | - | - |
+| T2 | Kamerafahrt DHSN | fehlerfreier Titel | fehlgeschlagen | High | [`coding#246`](https://github.com/cs24-sopr/project/issues/246) |
+| T3 | NPC-Naming | Anzeige korrekter Name | teilweise fehlgeschlagen | High | [`building#244`](https://github.com/cs24-sopr/project/issues/244) |
+| T4 | Einfürungsquest | Einleitung wird gestartet | fehlgeschlagen | Urgent | [`coding#79`](https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/79) |
+| T5 | Bibliotheksquest | Einführung, Start der Quest | fehlgeschlagen | High | [`coding#245`](https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/245) |
+| T6 | Quest Schaltalgebra | Erklärung und Schalträtsel | fehlgeschlagen | High | - |
+| T7 | Frontdoor | ist passierbar | bestanden | - | - |
+
+
 
 ### 3. Befunde
 
-#### Befund 1: [Kurztitel]
-- **Schweregrad:** Low / Medium / High / Urgent
+#### Befund 1: [Titel DHSN Kamerafahrt]
+- **Schweregrad:** High (because it's the first thing you see)
+- **Betroffene Änderung:** -
+- **Schritte zur Reproduktion:**
+  1. [Aufwachen]
+  2. [aus dem Fenster sehen und Kamerafahrt abwarten]
+- **Erwartetes Verhalten:** [Titel wird vollständig angezeigt]
+- **Tatsächliches Verhalten:** [an den Rändern abgeschnitten]
+- **Nachweis:** [leider nicht vorhanden, da die Quest nicht wiederholt werden kann]
+- **GitHub Issue:** [`coding#246`](https://github.com/cs24-sopr/project/issues/246) (neu)
+
+#### Befund 2: [NPC-Naming]
+- **Schweregrad:** Urgent
+- **Betroffene Änderung:** `asset#183`
+- **Schritte zur Reproduktion:**
+  1. [NPC ansehen (Cafeteria_Cook, Ersti-Coach, Librarian - es sind die betroffen, die NICHT renamed wurden)]
+  2. [Nametag lesen :D]
+- **Erwartetes Verhalten:** [korrekter Name]
+- **Tatsächliches Verhalten:** ["NPC" wird als Name angezeigt]
+- **Nachweis:** [Screenshot, Video oder Log]
+- **GitHub Issue:** [`building#244`](https://github.com/cs24-sopr/project/issues/244)
+
+#### Befund 3: [Falscher NPC vor der Schule]
+- **Schweregrad:** Urgent
+- **Betroffene Änderung:** -
+- **Schritte zur Reproduktion:**
+  1. [zum Haupteingang gehen]
+  2. [NPC vor der Schule ansprechen]
+- **Erwartetes Verhalten:** [Questlog spricht von verrückten Professor]
+- **Tatsächliches Verhalten:** [Obwohl Dialog auch auf verrückten Professor schließen lässt, steht Ersti-Coach dort.]
+- **Nachweis:** [Screenshot, Video oder Log]
+- **GitHub Issue:** [`building#244`](https://github.com/cs24-sopr/project/issues/244) (bereits vorhanden - Kommentar ergänzt)
+
+#### Befund 4: [Kein Start der Einleitungs-Quest]
+- **Schweregrad:** Urgent
+- **Betroffene Änderung:** -
+- **Schritte zur Reproduktion:**
+  1. [zum Haupteingang gehen]
+  2. [NPC vor der Schule ansprechen]
+- **Erwartetes Verhalten:** [Man bekommt eine Quest oder eine andere Aufgabe, die einen den Weg weist.]
+- **Tatsächliches Verhalten:** [Keine Questlog-aktualisierung oder sonstiger Hinweis, was zu tun ist. Dadurch ist man recht lost]
+- **Nachweis:** -
+- **GitHub Issue:** [`coding#79`](https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/79) (bereits vorhanden)
+
+#### Befund 5: [Bibliotheksquest: Fortschritt nicht zurückgesetzt]
+- **Schweregrad:** High
 - **Betroffene Änderung:** `TEAM#Issue-ID`
 - **Schritte zur Reproduktion:**
-  1. [Schritt 1]
-  2. [Schritt 2]
-- **Erwartetes Verhalten:** [Erwartung]
-- **Tatsächliches Verhalten:** [Beobachtung]
+  1. [Bibliothekarin ansprechen]
+- **Erwartetes Verhalten:** [Dialog der sie vorstellt und Aufgabe erklärt]
+- **Tatsächliches Verhalten:** [Obwohl ich den Server noch nie besucht hatte, weist der Dialog darauf hin, dass ich die Quest bereits abgeschlossen hab, und bietet mir lediglich an, diese als Challenge zu wiederholen.]
 - **Nachweis:** [Screenshot, Video oder Log]
-- **GitHub Issue:** `TEAM#Issue-ID` (neu / bereits vorhanden)
+- **GitHub Issue:** [`coding#245`](https://github.com/cs24-sopr/dhsn-minecraft-assets/issues/245) (neu)
+
+#### Befund 6: [Quest Schaltalgebra]
+- **Schweregrad:** High
+- **Betroffene Änderung:** `coding#139`
+- **Schritte zur Reproduktion:**
+  1. [in das Labor gehen]
+  2. [Teleportationsknopf drücken]
+- **Erwartetes Verhalten:** [Queststart]
+- **Tatsächliches Verhalten:** [Keine Änderung im Questlog, keine Einführung. Aber der Teleport funktioniert]
+- **Nachweis:** [Screenshot, Video oder Log]
+- **GitHub Issue:** no issue made, because fixing the others will help maybe?
 
 ### 4. Story-Abdeckung
 
 - [ ] Alle für diese Woche relevanten Storys wurden geprüft.
-- [ ] Nicht geprüfte Storys sind unten mit Grund aufgeführt.
+- [x] Nicht geprüfte Storys sind unten mit Grund aufgeführt.
 
 | Story | Geprüft? | Anmerkung |
 | :--- | :--- | :--- |
-| [Story / Issue-Ref] | Ja / Nein | [Grund, z. B. blockiert durch `builder#12`] |
+| [alle Storys] | Nein | [blockiert durch nicht-startende Einleitung] |
 
 ### 5. Gesamtbewertung
 
 - [ ] 🟢 **bestanden** (keine offenen Befunde)
 - [ ] 🟡 **bestanden mit Einschränkungen** (Befunde mit niedriger Priorität)
-- [ ] 🔴 **nicht bestanden** (Blocker oder mehrere schwerwiegende Befunde)
+- [x] 🔴 **nicht bestanden** (Blocker oder mehrere schwerwiegende Befunde)
 
 **Zusammenfassung:** [Kurzfazit in 2 bis 3 Sätzen]
 
+Der Bau der Schule ist hervorragend gelungen. 
+Man kann sich umsehen und bekommt einen Einblick. 
+Jedoch fehlt aufgrund der nicht-startenden Quests ein roter Faden, was einen etwas ziellos zurücklässt und schnell die Motivation schwinden lässt, zu erkunden (vor allem wenn man die Schule nicht kennt.)
+
 **Empfehlung:** [z. B. Änderungen übernehmen, Nachtest erforderlich]
+
+Es ist dringend erforderlich, das Starten der Quests zu betrachten.
+Leider war ein Testen dieser Quests bzw. der weiteren Funktionalitäten nicht möglich, da es an der Einführung scheiterte.
+Nach dem Fix der aufgetretenen Probleme sollte zeitnah ein neuer Test mit den übrigen Quests erfolgen.
