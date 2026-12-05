@@ -1,0 +1,473 @@
+:root {
+  --mc-bg: #f4f3ec;
+  --mc-surface: #ffffff;
+  --mc-surface-muted: #eae7db;
+  --mc-ink: #1e2420;
+  --mc-ink-muted: #535c55;
+  --mc-border: #2b302c;
+  --mc-grass: #5d9b3a;
+  --mc-grass-dark: #437627;
+  --mc-dirt: #7d5738;
+  --mc-gold: #c98a2b;
+  --mc-font-display: 'Pixelify Sans', monospace;
+  --mc-font-body: 'Space Grotesk', system-ui, sans-serif;
+  --mc-font-mono: 'JetBrains Mono', monospace;
+}
+
+.slidev-page {
+  height: 100%;
+}
+
+.slidev-layout {
+  position: relative;
+  height: 100%;
+  min-height: 100%;
+  box-sizing: border-box;
+  padding: 3rem 3.5rem 2.5rem;
+  color: var(--mc-ink);
+  font-family: var(--mc-font-body);
+  background-color: var(--mc-bg);
+  background-image:
+    linear-gradient(to right, rgba(43, 48, 44, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 48, 44, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 16px;
+  background-color: var(--mc-dirt);
+  background-image:
+    /* Blocky grass top row (8px) */
+    linear-gradient(
+      to right,
+      #5d9b3a 0 16px,
+      #6aad44 16px 32px,
+      #4e882f 32px 48px,
+      #62a33d 48px 64px
+    ),
+    /* Jagged grass-to-dirt transition (4px) */
+    linear-gradient(
+      to right,
+      #5d9b3a 0 8px,
+      #7d5738 8px 24px,
+      #4e882f 24px 40px,
+      #7d5738 40px 56px,
+      #6aad44 56px 64px
+    ),
+    /* Blocky dirt + stone pebbles row (4px) */
+    linear-gradient(
+      to right,
+      #7d5738 0 16px,
+      #6a472c 16px 32px,
+      #7a7f7d 32px 40px,
+      #8b6240 40px 56px,
+      #6a472c 56px 64px
+    );
+  background-size: 64px 8px, 64px 4px, 64px 4px;
+  background-position: 0 0, 0 8px, 0 12px;
+  background-repeat: repeat-x;
+  border-bottom: 3px solid var(--mc-border);
+}
+
+.slidev-layout h1 {
+  display: inline-block;
+  margin-left: 0;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.3rem;
+  font-family: var(--mc-font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--mc-ink);
+  text-shadow: 2px 2px 0 rgba(43, 48, 44, 0.14);
+  border-bottom: 4px solid var(--mc-grass);
+}
+
+.slidev-layout h2 {
+  font-family: var(--mc-font-display);
+  font-weight: 600;
+  color: var(--mc-grass-dark);
+}
+
+.slidev-layout p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.55;
+}
+
+.slidev-layout strong,
+.slidev-layout b {
+  color: var(--mc-ink);
+  font-weight: 700;
+}
+
+.slidev-layout :not(pre) > code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.88em;
+  background: var(--mc-surface-muted);
+  border: 1.5px solid #969386;
+  border-radius: 0;
+  padding: 0.08em 0.38em;
+  color: var(--mc-ink);
+}
+
+.slidev-layout blockquote {
+  background: var(--mc-surface);
+  border: 2px solid var(--mc-border);
+  border-left: 6px solid var(--mc-grass);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--mc-border);
+  padding: 0.15rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.slidev-layout ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0.9rem;
+}
+
+.slidev-layout ul > li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-left: 0;
+  margin-bottom: 0.55rem;
+  line-height: 1.55;
+}
+
+.slidev-layout ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 9px;
+  height: 9px;
+  background: var(--mc-grass);
+  border: 1.5px solid var(--mc-border);
+  box-shadow: 1.5px 1.5px 0 var(--mc-border);
+}
+
+.slidev-layout ul ul {
+  margin-top: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.slidev-layout ul ul > li::before {
+  width: 7px;
+  height: 7px;
+  top: 0.58em;
+  background: var(--mc-dirt);
+}
+
+.slidev-layout ol {
+  list-style: none;
+  counter-reset: mc-item;
+  padding-left: 0;
+  margin-bottom: 1rem;
+}
+
+.slidev-layout ol > li {
+  counter-increment: mc-item;
+  position: relative;
+  padding-left: 2.6rem;
+  margin-left: 0;
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+}
+
+.slidev-layout ol > li::before {
+  content: counter(mc-item);
+  position: absolute;
+  left: 0;
+  top: 0.1em;
+  width: 1.7rem;
+  height: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mc-grass);
+  color: #ffffff;
+  font-family: var(--mc-font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  border: 2px solid var(--mc-border);
+  box-shadow: 2px 2px 0 var(--mc-border);
+}
+
+/* Blocky cards */
+.mc-card {
+  background: var(--mc-surface);
+  border: 2.5px solid var(--mc-border);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--mc-border);
+  padding: 1rem 1.25rem;
+}
+
+.mc-card-green {
+  border-top: 6px solid var(--mc-grass);
+}
+
+.mc-card-dirt {
+  border-top: 6px solid var(--mc-dirt);
+}
+
+.mc-card-gold {
+  border-top: 6px solid var(--mc-gold);
+}
+
+.mc-card-title {
+  font-family: var(--mc-font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--mc-grass-dark);
+  margin-bottom: 0.65rem;
+}
+
+.mc-card ul {
+  margin-bottom: 0;
+}
+
+.mc-card li {
+  font-size: 0.96rem;
+  line-height: 1.48;
+  margin-bottom: 0.42rem;
+}
+
+.mc-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* Blocky badges */
+.mc-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  font-family: var(--mc-font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: var(--mc-surface);
+  color: var(--mc-ink);
+  border: 2px solid var(--mc-border);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--mc-border);
+}
+
+.mc-badge-green {
+  background: #eef6e7;
+  color: var(--mc-grass-dark);
+  border-color: var(--mc-border);
+}
+
+/* Team tiles */
+.mc-team-tile {
+  background: var(--mc-surface);
+  border: 2px solid var(--mc-border);
+  border-left: 6px solid var(--mc-grass);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--mc-border);
+  padding: 0.85rem 1rem;
+  text-align: left;
+}
+
+.mc-team-tile.is-orga {
+  background: #eef6e7;
+  border-left-color: var(--mc-grass-dark);
+}
+
+.mc-team-name {
+  font-family: var(--mc-font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--mc-ink);
+  margin-bottom: 0.25rem;
+}
+
+.mc-team-meta {
+  font-size: 0.9rem;
+  color: var(--mc-ink-muted);
+  line-height: 1.4;
+}
+
+/* Title slide */
+.slidev-layout.mc-title-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 4.5rem;
+  background-color: var(--mc-bg);
+  background-image:
+    linear-gradient(to right, rgba(43, 48, 44, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 48, 44, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, #e4f1f8 0%, #f4f3ec 68%);
+  background-size: 24px 24px, 24px 24px, 100% 100%;
+}
+
+.slidev-layout.mc-title-slide::before {
+  display: none;
+}
+
+.slidev-layout.mc-title-slide::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 44px;
+  background-color: #787d7b;
+  background-image:
+    /* Blocky grass top (12px) */
+    linear-gradient(
+      to right,
+      #5d9b3a 0 16px,
+      #6aad44 16px 32px,
+      #4e882f 32px 48px,
+      #62a33d 48px 64px
+    ),
+    /* Jagged grass overhang into dirt (6px) */
+    linear-gradient(
+      to right,
+      #5d9b3a 0 8px,
+      #7d5738 8px 24px,
+      #4e882f 24px 40px,
+      #7d5738 40px 56px,
+      #6aad44 56px 64px
+    ),
+    /* Blocky dirt middle (12px) */
+    linear-gradient(
+      to right,
+      #7d5738 0 16px,
+      #6a472c 16px 32px,
+      #8b6240 32px 48px,
+      #6a472c 48px 64px
+    ),
+    /* Blocky gray stone base (14px) */
+    linear-gradient(
+      to right,
+      #7a7f7d 0 16px,
+      #686d6b 16px 32px,
+      #8d9290 32px 48px,
+      #6f7472 48px 64px
+    );
+  background-size: 64px 12px, 64px 6px, 64px 12px, 64px 14px;
+  background-position: 0 0, 0 12px, 0 18px, 0 30px;
+  background-repeat: repeat-x;
+  border-top: 3px solid var(--mc-border);
+}
+
+.slidev-layout.mc-title-slide h1 {
+  font-size: 4.25rem;
+  line-height: 1.05;
+  border-bottom: none;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0;
+  text-shadow: 4px 4px 0 var(--mc-grass);
+}
+
+/* Subtle gray stone bottom strip on content slides */
+.slidev-layout:not(.mc-title-slide) {
+  box-shadow: inset 0 -8px 0 #7a7f7d;
+}
+
+/* Subtle speaker markers on slides */
+.slidev-layout.mc-lucas:not(.mc-title-slide)::after,
+.slidev-layout.mc-rick:not(.mc-title-slide)::after,
+.slidev-layout.mc-jaessin:not(.mc-title-slide)::after {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.85rem;
+  padding-left: 0.85rem;
+  font-family: var(--mc-font-mono);
+  font-size: 0.7rem;
+  line-height: 1;
+  color: var(--mc-ink-muted);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.slidev-layout.mc-lucas:not(.mc-title-slide)::after {
+  content: 'Lucas';
+  background: linear-gradient(var(--mc-gold), var(--mc-gold)) left center / 7px 7px no-repeat;
+}
+
+.slidev-layout.mc-rick:not(.mc-title-slide)::after {
+  content: 'Rick';
+  background: linear-gradient(var(--mc-grass), var(--mc-grass)) left center / 7px 7px no-repeat;
+}
+
+.slidev-layout.mc-jaessin:not(.mc-title-slide)::after {
+  content: 'Jässin';
+  background: linear-gradient(var(--mc-dirt), var(--mc-dirt)) left center / 7px 7px no-repeat;
+}
+
+/* Minecraft block-placement slide transition */
+@keyframes mcBlockPlace {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.mc-blocks-enter-active {
+  animation: mcBlockPlace 0.24s steps(4, end) both;
+}
+
+.mc-blocks-leave-active {
+  transition: opacity 0.12s steps(2, end), transform 0.12s steps(2, end);
+}
+
+.mc-blocks-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.mc-blocks-enter-active h1,
+.mc-blocks-enter-active h2,
+.mc-blocks-enter-active .mc-card,
+.mc-blocks-enter-active .mc-team-tile,
+.mc-blocks-enter-active .mc-badge,
+.mc-blocks-enter-active ul > li,
+.mc-blocks-enter-active ol > li {
+  animation: mcBlockPlace 0.22s steps(4, end) both;
+}
+
+.mc-blocks-enter-active .mc-card:nth-child(2),
+.mc-blocks-enter-active .mc-team-tile:nth-child(2),
+.mc-blocks-enter-active ul > li:nth-child(2),
+.mc-blocks-enter-active ol > li:nth-child(2) {
+  animation-delay: 0.04s;
+}
+
+.mc-blocks-enter-active .mc-card:nth-child(3),
+.mc-blocks-enter-active .mc-team-tile:nth-child(3),
+.mc-blocks-enter-active ul > li:nth-child(3),
+.mc-blocks-enter-active ol > li:nth-child(3) {
+  animation-delay: 0.08s;
+}
+
+.mc-blocks-enter-active .mc-team-tile:nth-child(4),
+.mc-blocks-enter-active ul > li:nth-child(4),
+.mc-blocks-enter-active ol > li:nth-child(4) {
+  animation-delay: 0.12s;
+}
+
+.mc-blocks-enter-active .mc-team-tile:nth-child(5),
+.mc-blocks-enter-active ol > li:nth-child(5) {
+  animation-delay: 0.16s;
+}
+
+.mc-blocks-enter-active .mc-team-tile:nth-child(6),
+.mc-blocks-enter-active ol > li:nth-child(6) {
+  animation-delay: 0.2s;
+}
