@@ -400,6 +400,12 @@ class: mc-jaessin
 
 # CI/CD (Automatisierung)
 
+<div class="mc-card mc-card-gold text-center py-1 px-4 mb-2">
+  <div class="">
+    <img src="/ci-flow.png" alt="Firewall" class="h-90 mx-auto mb-3 object-contain" />
+  </div>
+</div>
+
 ---
 class: mc-lucas
 routeAlias: reporting
