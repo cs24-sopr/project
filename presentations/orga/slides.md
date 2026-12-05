@@ -304,9 +304,8 @@ class: mc-rick
 
 > Metadaten und Hyperlinks für Übersicht ohne feste Struktur
 
-<!-- TODO:
-- reveal images (placed in public/)
--->
+<div class="grid grid-cols-12 gap-6 mt-4 items-start">
+<div class="col-span-7">
 
 - Einschränkungen in Arbeit zwischen Repositories
     - Board
@@ -315,7 +314,20 @@ class: mc-rick
     - Pull-Requests: Squash statt nur Merge -> nachvollziehbares Git Log
     - Issue Templates
 
-<!-- TODO -->
+</div>
+<div class="col-span-5">
+  <AnimatedImageList
+    :images="[
+      { src: '/tracking-ticket.png', caption: 'Tracking Ticket' },
+      { src: '/issue-templates.png', caption: 'Issue Templates' },
+    ]"
+  />
+</div>
+</div>
+
+<!-- 
+Templates: Beschreibung d. Situation; Technische Hilfsmittel; Akzeptanzkriterien
+-->
 
 ---
 layout: section
