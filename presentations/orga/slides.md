@@ -252,7 +252,9 @@ class: mc-rick
 
 # Dokumentation
 
-<!-- TODO: this could each be supported by a screenshot and a highlight of the bullet list item -->
+<div class="grid grid-cols-12 gap-6 mt-4 items-center">
+<div class="col-span-7">
+
 - Zentrale Projektdokumentation in Markdown
      - Richtlinien
      - Notizen aus Arbeitspaketen
@@ -262,6 +264,16 @@ class: mc-rick
      - JavaScript Projekt, unterstützt Einbindung von React Komponenten
      - generiert HTML aus den Markdowndateien
 
+</div>
+<div class="col-span-5">
+  <AnimatedImageList
+    :images="[
+      { src: '/guidelines.png', caption: 'Richtlinien' },
+      { src: '/team-notes.png', caption: 'Team-Notizen' },
+    ]"
+  />
+</div>
+</div>
 <!-- TODO -->
 
 ---
