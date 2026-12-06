@@ -55,6 +55,18 @@ Kurzer Überblick über die Struktur der Orga-Präsentation und die Aufteilung a
 -->
 
 ---
+layout: section
+class: mc-lucas
+---
+
+# Einleitung & Auftrag im Projekt
+
+<!--
+Sprecher: Lucas
+Überleitung von der Gliederung in den ersten Themenblock (Projektmotivation, Technologiewahl und Rolle des Orga-/RI-Teams).
+-->
+
+---
 class: mc-lucas
 ---
 
