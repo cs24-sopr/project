@@ -138,7 +138,7 @@ class: mc-lucas
 
 </div>
 <div class="mc-card mc-card-dirt">
-<div class="mc-card-title">Verteilung als AddOn</div>
+<div class="mc-card-title">Verteilung als Add-on</div>
 
 - Eigenständiges Paket (`.mcworld` und `.mctemplate`)
 - Keine manuelle Modloader-Installation nötig
@@ -257,17 +257,21 @@ class: mc-rick
 # Agile Arbeitsweise
 
 - Warum Agil?
-  - Unklarheit bzgl. Anforderungen
-  - Notwendigkeit regelmäßiger Zwischenstände
+  - Anforderungen wuchsen mit dem Produkt
+  - 6 Teams brauchten regelmäßige, vorzeigbare Zwischenstände
 - unsere Umsetzung
   - Elemente aus Scrum: Sprints, Backlog, Planung
-  - freie Umsetzung in Teams
   - Vorgaben nur an Schnittstellen
+  - freie Taktung pro Team (Sprint oder Kanban)
 
-<!-- 
-freie Umsetzung: manche strenge Sprintplanung, andere nur Kanban
+<!--
+Sprecher: Rick
 
-Schnittstellen: -> Board
+Vorgaben: Einheitlich waren nur Board-Felder, Issue-Format, Review und Abgaberhythmus.
+
+Sprint Retrospektive hat sich zb nicht durchgesetzt.
+
+Loser Wochenrhythmus, manche reports nach Sprint, manche nach Kalenderwoche 
 -->
 
 ---
@@ -279,14 +283,15 @@ class: mc-rick
 <div class="grid grid-cols-12 gap-6 mt-4 items-center">
 <div class="col-span-7">
 
-- Zentrale Projektdokumentation in Markdown
+- Zentrale Projektdokumentation in Markdown (`.mdx`)
      - Richtlinien
      - Notizen aus Arbeitspaketen
      - <Link to="reporting" title="Status-" /> und Testberichte (+ Vorlagen)
 - Werkzeug: Docusaurus
      - freie Software (MIT)
-     - JavaScript Projekt, unterstützt Einbindung von React Komponenten
-     - generiert HTML aus den Markdowndateien
+     - React-Komponenten für interaktive Inhalte (z. B. Release-Vergleich)
+     - generiert HTML aus den Markdown-Dateien
+     - automatisches Deployment über GitHub Pages <!-- mehr dazu bei Jässin rahh -->
 
 </div>
 <div class="col-span-5">
@@ -298,7 +303,10 @@ class: mc-rick
   />
 </div>
 </div>
-<!-- TODO -->
+
+<!--
+Sprecher: Rick
+-->
 
 ---
 class: mc-rick
@@ -306,37 +314,55 @@ class: mc-rick
 
 # Project Board
 
-- GitHub Feature "Projects"
-- Tabellen- und Boardansichten
-    - Team: Board
-    - Planung/Backlog: Tabelle
-- grundlegende Importierfunktionen
+<div class="grid grid-cols-12 gap-6 mt-4 items-center">
+<div class="col-span-7">
 
-<!-- 
+- Ein zentrales Board für alle 6 Teams
+- Drei Ansichten:
+    - Backlog: alle Issues, nach Team gefiltert
+    - Planning: Gruppierung nach Sprint
+    - Team-Sprint: aktives Board pro Team
+- Auto-Add: Issue-Formular verknüpft neue Tickets direkt mit dem Board
+- Felder: Assigned Team, Status, Story Points, Sprint
 
-TODO: Sagt Lucas etwas zu unserer Sprintplanung? Ansonsten hier.
+</div>
+<div class="col-span-5">
+  <AnimatedImageList
+    :images="[
+      { src: '/board.png', caption: 'Backlog der Orga' },
+    ]"
+  />
+</div>
+</div>
 
-Importierfunktion: Bindeglied der verschiedenen Repositories
+<!--
+Sprecher: Rick
+Neue Issues landen über das Issue-Formular automatisch auf Project #3. 
 
+- backlog sammeln
+- planning fuer sprint planung
+- team sprint fuer aktuellen Stand
+
+Grenze: GitHub Projects kann Issues aus vielen Repos sammeln, aber Abhängigkeiten und Parent/Sub-Issues nicht sauber repoübergreifend abbilden. Deshalb gab es pro Quest-Meilenstein manuelle Tracking-Tickets. 
 -->
 
 ---
 class: mc-rick
 ---
 
-# GitHub allgemein
+# GitHub-Konventionen
 
 > Metadaten und Hyperlinks für Übersicht ohne feste Struktur
 
 <div class="grid grid-cols-12 gap-6 mt-4 items-start">
 <div class="col-span-7">
 
+- teilweise Konventionen, teils konfigurierbare Einstellungen
+    - Pull-Requests: Squash-Merge -> nachvollziehbares Git Log
+    - Issue Templates
 - Einschränkungen in Arbeit zwischen Repositories
     - Board
     - Tracking Tickets
-- teilweise Konventionen, teils konfigurierbare Einstellungen
-    - Pull-Requests: Squash statt nur Merge -> nachvollziehbares Git Log
-    - Issue Templates
 
 </div>
 <div class="col-span-5">
@@ -349,8 +375,17 @@ class: mc-rick
 </div>
 </div>
 
-<!-- 
-Templates: Beschreibung d. Situation; Technische Hilfsmittel; Akzeptanzkriterien
+<div class="flex flex-wrap gap-3 mt-4">
+  <span class="mc-badge mc-badge-green">Quality Gate: 1 Review, Squash-only, Required Checks</span>
+</div>
+
+<!--
+Sprecher: Rick
+GitHub ist bei uns mehr als Ablage: Issue Forms erzwingen WHAT, HOW und TEST, das Formular hängt das Ticket automatisch ins Board, und die Kennung TEAM#Issue-ID verbindet Doku, Commit und PR. Das PR-Template und der Review sichern die Qualität, Squash-Merge hält das Git-Log lesbar. Conventional Commits und Dependabot sind kleine Regeln mit großer Wirkung.
+
+Das Quality Gate ist nicht nur Konvention: Ein aktives Ruleset auf main verlangt einen Approval, erlaubt nur Squash-Merges und verlangt die Required Status Checks. Damit kommt kein PR am Review vorbei.
+
+Beispiel für die Kette: Aus einem Issue wird ein Branch, ein PR, ein Review und am Ende ein Release. Diese Kette ist für alle sechs Teams gleich, unabhängig davon, ob jemand Code, Assets oder Doku ändert.
 -->
 
 ---
@@ -366,7 +401,7 @@ class: mc-jaessin
 class: mc-jaessin
 ---
 
-# Arbeit in einer Github-Organisation
+# Arbeit in einer GitHub-Organisation
 
 - Repositories für verschiedene Zwecke (Planung, Assets, ...)
 - Unterteilung der Mitglieder in "Teams"
@@ -450,7 +485,7 @@ class: mc-jaessin
 
 <div class="mc-card mc-card-gold text-center py-1 px-4 mb-2">
   <div class="">
-    <img src="/ci-flow.png" alt="Firewall" class="h-90 mx-auto mb-3 object-contain" />
+    <img src="/ci-flow.png" alt="CI/CD-Flow" class="h-90 mx-auto mb-3 object-contain" />
   </div>
 </div>
 
@@ -598,7 +633,7 @@ class: mc-lucas
 <div class="mc-card mc-card-dirt">
 <div class="mc-card-title">Weitere Ideen</div>
 
-- Registrierung und Veröffentlichung auf gängigen AddOn-Plattformen
+- Registrierung und Veröffentlichung auf gängigen Add-on-Plattformen
 - Bereitstellung zum Download auf der eigenen Projekt-Website
 - Spielbare Präsentation beim Tag der offenen Tür der DHSN Leipzig
 
@@ -632,7 +667,7 @@ class: mc-title-slide text-center
   </div>
   <div class="mc-card mc-card-gold py-3 px-4">
     <div class="mc-card-title text-lg mb-1">6 Wochen</div>
-    <div class="text-xs opacity-80">Von der Idee zum AddOn</div>
+    <div class="text-xs opacity-80">Von der Idee zum Add-on</div>
   </div>
   <div class="mc-card mc-card-dirt py-3 px-4">
     <div class="mc-card-title text-lg mb-1">Open Source</div>
