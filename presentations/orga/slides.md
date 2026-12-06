@@ -59,11 +59,11 @@ layout: section
 class: mc-lucas
 ---
 
-# Einleitung & Auftrag im Projekt
+# Einleitung
 
 <!--
 Sprecher: Lucas
-Überleitung von der Gliederung in den ersten Themenblock (Projektmotivation, Technologiewahl und Rolle des Orga-/RI-Teams).
+Überleitung von der Gliederung in Punkt 1: Motivation des Projekts und Wahl von Minecraft Bedrock.
 -->
 
 ---
@@ -157,6 +157,18 @@ class: mc-lucas
 <!--
 Sprecher: Lucas
 Begründung der Technologiewahl: Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten. Ein AddOn lässt sich ohne manuelle Modloader-Installation direkt importieren.
+-->
+
+---
+layout: section
+class: mc-lucas
+---
+
+# Auftrag und Rolle im Projekt
+
+<!--
+Sprecher: Lucas
+Überleitung zu Punkt 2: Einordnung in die 6 Teams und Abgrenzung von Team Organisation und Querschnittsaufgabe RI.
 -->
 
 ---
@@ -443,6 +455,18 @@ class: mc-jaessin
 </div>
 
 ---
+layout: section
+class: mc-lucas
+---
+
+# Reporting
+
+<!--
+Sprecher: Lucas
+Überleitung zu Punkt 5: Wie das wöchentliche Reporting und die laufende Abstimmung im Projekt organisiert waren.
+-->
+
+---
 class: mc-lucas
 routeAlias: reporting
 ---
@@ -482,6 +506,18 @@ flowchart LR
 <!--
 Sprecher: Lucas
 Vorstellen, wie das wöchentliche Reporting funktioniert hat: Team-Updates am Wochenende, RI-Konsolidierung und PDF-Export für die Betreuerin sowie direktes Nachsteuern bei Blockern (z. B. fehlenden Zuarbeiten oder kritischen Bugs).
+-->
+
+---
+layout: section
+class: mc-lucas
+---
+
+# Ergebnisse, offene Punkte und Ausblick
+
+<!--
+Sprecher: Lucas
+Überleitung zu Punkt 6: Lessons Learned, verbleibende Aufgaben bis zum Release und Fazit.
 -->
 
 ---
