@@ -350,7 +350,7 @@ Grenze: GitHub Projects kann Issues aus vielen Repos sammeln, aber Abhängigkeit
 class: mc-rick
 ---
 
-# GitHub-Konventionen
+# GitHub allgemein
 
 > Metadaten und Hyperlinks für Übersicht ohne feste Struktur
 
@@ -360,6 +360,7 @@ class: mc-rick
 - teilweise Konventionen, teils konfigurierbare Einstellungen
     - Pull-Requests: Squash-Merge -> nachvollziehbares Git Log
     - Issue Templates
+    - Dependency-Analysis: Dependabot
 - Einschränkungen in Arbeit zwischen Repositories
     - Board
     - Tracking Tickets
@@ -373,10 +374,6 @@ class: mc-rick
     ]"
   />
 </div>
-</div>
-
-<div class="flex flex-wrap gap-3 mt-4">
-  <span class="mc-badge mc-badge-green">Quality Gate: 1 Review, Squash-only, Required Checks</span>
 </div>
 
 <!--
