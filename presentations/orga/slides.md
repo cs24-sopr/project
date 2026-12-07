@@ -288,9 +288,9 @@ class: mc-rick
      - Notizen aus Arbeitspaketen
      - <Link to="reporting" title="Status-" /> und Testberichte (+ Vorlagen)
 - Werkzeug: Docusaurus
+     - generiert HTML aus den Markdown-Dateien
      - freie Software (MIT)
      - React-Komponenten für interaktive Inhalte (z. B. Release-Vergleich)
-     - generiert HTML aus den Markdown-Dateien
      - automatisches Deployment über GitHub Pages <!-- mehr dazu bei Jässin rahh -->
 
 </div>
