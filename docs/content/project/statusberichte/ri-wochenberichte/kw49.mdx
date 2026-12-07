@@ -1,0 +1,93 @@
+---
+sidebar_position: 7
+---
+
+# RI Wöchentliches Update: KW 49
+
+- **Projekt:** Virtueller Nachbau der DHSN Leipzig
+- **Datum:** 2026-12-06
+- **Berichtszeitraum:** KW 49
+- **RI-Team / Ersteller:** Organisation, Leitung und Infrastruktur (Lucas)
+
+---
+
+### Gesamtstatus
+- [ ] 🟢 **stabil**
+- [x] 🟡 **Risiken / Klärungen**
+- [ ] 🔴 **relevante Blocker**
+
+---
+
+### Wichtige Änderungen
+- `orga`: Week 5 Submission (`#213`/PR `#225`), Publikationsoptionen
+  (`#97`/PR `#187`), Logo/Banner (`#235`/PR `#236`), OP-Rechte (`#234`) und
+  Musiklizenz (`assets#191`/PR `#192`) abgeschlossen. Präsentation (PR
+  `#229`) und MIT-Lizenz (PR `#237`, `assets#190`) in Arbeit.
+- `gameplay-tests`: Test-Report KW 49 (`kw49.mdx`, PR `#238` offen, Stand
+  `2026.12.05.0400`): nicht bestanden. Frontdoor (T7) und Start (T1) ok;
+  5 Befunde bei Kamerafahrt (`#246`), NPC-Naming (`#244`),
+  Einführungsquest (`assets#79`), Bibliotheksquest (`#245`) und
+  Schaltalgebra.
+- `asset-design`: KW-49-Bericht (`kw49.mdx`, PR `#247`) gemerged. Alle
+  Asset-Aufträge bis Annahmeschluss abgeschlossen, NPCs umbenannt
+  (`#231`/`assets#183`), Repo bereinigt (`assets#189`), Lookbook gedruckt
+  und Major-Release `1.0.0` (04.12.) veröffentlicht.
+- `builder`: Sprint-6-Bericht (PR `#248` gemerged). 19 Bau-Tickets
+  abgeschlossen (u. a. `#124`, `#136`, `#144`, `#172`, `#178`-`#180`,
+  `#193`-`#196`, `#200`, `#201`, `#204`, `#214`-`#216`, `#242`, `#244`).
+- `story-design`: KW-49-Bericht (PR `#243` gemerged). Quest- und
+  Übersichtstickets bearbeitet (`#26`-`#30`, `#32`, `#34`, `#35`);
+  Präsentationsvorbereitung (`story#33`) in Arbeit.
+- `recherche`: KW-49-Bericht (PR `#249` gemerged). Commandblock-Recherche
+  (`recherche#5`) und Quest-2-Konfiguration (`project#212`) in Arbeit;
+  Quest 3 (`project#227`) durch `assets#148` blockiert.
+- `coding-interactions` (laut GitHub, Sprint-5/6-Bericht ausstehend):
+  Releases `1.0.0` (04.12.) und `1.0.1` (05.12.) erstellt. Tür-Bug
+  (`assets#171`), Kompass-Setup (`assets#173`), NPC-Namen (`assets#175`),
+  `map_cleanup` (`assets#197`), Kamerafahrt-Titel (`project#246`) und
+  PR `#196` gemerged; `project#245`, `assets#148`, `assets#200` offen.
+
+### Neue / geänderte Schnittstellen
+- `asset-design` / `orga`: Datapack-Releases `1.0.0` (04.12.) und `1.0.1`
+  (05.12.) über die reparierte Release-Pipeline (`assets#151`) bereitgestellt.
+- `orga#97`: Publikationsentscheidung über PR `#187` dokumentiert.
+- `orga#239`/`#240`: Entrypoint-Release-Pipeline und org-README in Arbeit.
+
+### Konflikte / offene Entscheidungen
+- **Ausstehende Berichte / offener PR:** Coding-Berichte (Sprint 5 und
+  Sprint 6) fehlen; Gameplay-Test-PR (`#238`) noch offen (`#243`, `#248`,
+  `#249` inzwischen gemerged).
+- **Gameplay-Befunde vor Abnahme:** Nach Test KW 49 wurden `#246` und `#244`
+  bereits geschlossen, aber `project#245` (Library Quest) sowie `assets#79`,
+  `#157`, `#200` (Replay Awakening Quest) und Schaltalgebra sind offen.
+- **Quest-Tracking (`#205`, `#206`, `#228`):** Quest 2 (`#212`) in
+  Bearbeitung; Quest 3 (`#227`) wartet auf `assets#148`.
+
+### Blocker
+- **Quest 3 Integration (`project#227`):** Blockiert durch offene
+  Implementierung `dhsn-minecraft-assets#148` (Das große Finale).
+- **Teamkapazität (`recherche`):** Mitarbeit eines Mitglieds weiterhin
+  ausbleibend; `recherche#5` und `project#212` verzögert.
+- **Gelöst seit Vorwoche:** Eingangstür (`assets#171`), NPC-Nametags
+  (`assets#175`, `project#244`), Kamerafahrt-Titel (`project#246`) und
+  Musiklizenz (`assets#191`) behoben.
+
+### Wichtige Termine
+- **06.12.2026:** Vereinbarte Projekt-/Add-on-Deadline.
+- **09.12.2026 / 11.12.2026:** Prüfungstermine (Exam Group 1 & 2).
+
+### Maßnahmen bis zur nächsten Woche
+- Offenen Gameplay-Test-PR (`#238`) sowie Coding-Status einholen, mergen
+  und `Wochenbericht_6.pdf` finalisieren.
+- Verbleibende Urgent-/High-Gameplay-Bugs (`project#245`, `assets#148`,
+  `assets#157`, `assets#200`, Schaltalgebra) beheben und Nachtest fahren.
+- Offene Orga-Abschlusspunkte (`#96`/PR `#229`, `#142`/PR `#237`, `#139`,
+  `#207`, `#208`, `#239`, `#240`) vor den Prüfungsterminen abschließen.
+
+### Teams mit besonderem Klärungsbedarf
+- `coding-interactions`: Fehlende Sprint-Berichte (5 & 6) sowie offene
+  Quest-/Bug-Tickets (`assets#148`, `#200`, `project#245`, Schaltalgebra).
+- `recherche-publishing-courses`: Abschluss von `recherche#5`, `#212` und
+  `#227` bei reduziertem Team.
+- `orga-lead-infra`: Merge der KW-49-PRs, Finale Präsentation (`#96`) und
+  Lizenz-/Cleanup-Abschluss (`#142`, `#208`).
