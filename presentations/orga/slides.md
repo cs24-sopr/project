@@ -156,7 +156,7 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Begründung der Technologiewahl: Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten. Ein AddOn lässt sich ohne manuelle Modloader-Installation direkt importieren.
+Begründung der Technologiewahl: Ursprünglich bestand die Wahl zwischen Luanti (ehemals Minetest) und Minecraft. Die Entscheidung fiel auf Minecraft Bedrock, weil es in der Zielgruppe deutlich verbreiteter ist. Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten; ein AddOn lässt sich ohne manuelle Modloader-Installation direkt importieren.
 -->
 
 ---
@@ -426,7 +426,7 @@ class: mc-jaessin
 </div>
 
 - Versionskontrolle und Überblick mithilfe von Releases
-- Github Action Worldflows zur Automatisierung
+- GitHub Action Workflows zur Automatisierung
 
 ---
 class: mc-jaessin
@@ -440,7 +440,7 @@ class: mc-jaessin
     <li>Betriebssystem: Ubuntu Server</li>
     <li>Minecraft in Form eines Docker-Containers</li>
     <li>Bash-Scripts für Backups und Releases</li>
-    <li>Github Action Worldflows zur Automatisierung (<code>gh</code>-CLI)</li>
+    <li>GitHub Action Workflows zur Automatisierung (<code>gh</code>-CLI)</li>
   </ul>
   <div class="mc-card mc-card-gold text-center py-2 px-4 mb-4">
     <div class="flex">
