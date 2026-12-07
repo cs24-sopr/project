@@ -584,29 +584,21 @@ class: mc-lucas
   <span class="mc-badge mc-badge-green">Ansprechpartner nach Projektabschluss: Lucas Hummitzsch und Rick Omonsky</span>
 </div>
 
-<div class="grid grid-cols-3 gap-4 mt-3">
+<div class="grid grid-cols-2 gap-5 mt-3">
 <div class="mc-card mc-card-green">
-<div class="mc-card-title">06.12.2026: Add-on-Deadline</div>
+<div class="mc-card-title">Zum Projektabschluss umgesetzt</div>
 
-- Gameplay-Tests abgeschlossen
-- Großteil der Quests gemerged (letzte 2 PRs offen)
-- Spielbaren Stand für Prüfung bereitstellen
-
-</div>
-<div class="mc-card mc-card-gold">
-<div class="mc-card-title">09.12.2026: Prüfung</div>
-
-- Abschlusspräsentation (08:45 - 09:30 Uhr)
-- Team Orga präsentiert als erstes Team
-- Ergebnisse & Ausblick vorstellen
+- Wöchentliche Statusberichte (KW 44 bis KW 49) und Gameplay-Tests abgeschlossen
+- Spielbares Bedrock-AddOn und Projektdokumentation finalisiert
+- Logo (ohne Creeper) und `intro_music.ogg` rechtssicher ausgetauscht
 
 </div>
 <div class="mc-card mc-card-dirt">
-<div class="mc-card-title">Danach: Öffentliches Release</div>
+<div class="mc-card-title">Ausblick: Öffentliches Release</div>
 
-- MIT-Zustimmungen per Commit abschließen
-- In-Game-Credits & Release-Repo bereitstellen
-- Justiziariat (DHSN) & Mojang klären
+- MIT-Zustimmungen aller Contributors per Commit abschließen
+- In-Game-Credits und separates Release-Repository bereitstellen
+- Rechtliche Abstimmung mit Justiziariat (DHSN) und Mojang klären
 
 </div>
 </div>
