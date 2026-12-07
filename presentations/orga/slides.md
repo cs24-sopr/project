@@ -510,10 +510,10 @@ routeAlias: reporting
 
 <div class="grid grid-cols-2 gap-5 mt-1">
 <div class="mc-card mc-card-green py-3 px-4">
-<div class="mc-card-title text-base mb-1.5">Wöchentliche Statusberichte (KW 44 bis KW 48)</div>
+<div class="mc-card-title text-base mb-1.5">Wöchentliche Statusberichte (KW 44 bis KW 49)</div>
 
 - Vorlage von Word/Opal in Markdown (`.mdx`) überführt für versionierte Pflege per PR
-- Vorbefüllung aus GitHub Issues (CLI/Skill) und automatischer PDF-Export (`Wochenbericht_1.pdf` bis `5.pdf`)
+- Vorbefüllung aus GitHub Issues (CLI/Skill) und automatischer PDF-Export (`Wochenbericht_1.pdf` bis `6.pdf`)
 - Wöchentliche Konsolidierung als RI-Gesamtbericht
 
 </div>
@@ -588,9 +588,9 @@ class: mc-lucas
 <div class="mc-card mc-card-green">
 <div class="mc-card-title">06.12.2026: Add-on-Deadline</div>
 
-- Finale Gameplay-Tests abschließen
-- Letzte Bugfixes zusammenführen
-- Spielbaren Stand einfrieren
+- Gameplay-Tests abgeschlossen
+- Großteil der Quests gemerged (letzte 2 PRs offen)
+- Spielbaren Stand für Prüfung bereitstellen
 
 </div>
 <div class="mc-card mc-card-gold">
@@ -604,9 +604,8 @@ class: mc-lucas
 <div class="mc-card mc-card-dirt">
 <div class="mc-card-title">Danach: Öffentliches Release</div>
 
-- MIT-Zustimmungen per Commit einholen
-- Logo (ohne Creeper) & `intro_music.ogg` finalisieren
-- Credits & Release-Repo bereitstellen
+- MIT-Zustimmungen per Commit abschließen
+- In-Game-Credits & Release-Repo bereitstellen
 - Justiziariat (DHSN) & Mojang klären
 
 </div>
@@ -618,8 +617,8 @@ Transparenter Blick auf die verbleibenden Restaufgaben nach dem Präsentationste
 Hinweis zu den Credits: In-Game-Credits wurden zwar abgestimmt, aber zeitlich bis zum 09.12. bewusst nicht mehr ins Add-on geschoben und werden stattdessen für das öffentliche Release nachgeholt.
 Rechtliches / Minecraft-Veröffentlichung (aus Issue #97 & #142):
 - Pflicht-Disclaimer auf jeder Download-Seite: "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
-- Branding: "Minecraft" nur im Sekundärtitel; keine offiziellen Logos, geschützte Fonts oder Creeper-Gesicht in Icons/Bannern (daher Logo-Anpassung).
-- Assets & Lizenz: Keine Mojang-Originaldateien; alle Assets selbst erstellt oder rechtssicher lizenziert (daher Austausch von intro_music.ogg) + MIT-Zustimmung aller Contributors per Commit.
+- Branding: "Minecraft" nur im Sekundärtitel; keine offiziellen Logos, geschützte Fonts oder Creeper-Gesicht in Icons/Bannern (Logo ohne Creeper bereits umgesetzt).
+- Assets & Lizenz: Keine Mojang-Originaldateien; alle Assets selbst erstellt oder rechtssicher lizenziert (intro_music.ogg bereits durch frei lizenzierte Datei ersetzt) + MIT-Zustimmung aller Contributors per Commit.
 - Hochschul-Marketing ("Constructed promotions"): Reine Semesterarbeit/Prüfung ist erlaubt; offizielles DHSN-Marketing (dhsn.de, Social Media, Tag der offenen Tür) ist ohne schriftliche Mojang-Erlaubnis untersagt. Dafür muss die DHSN (Justiziariat / Öffentlichkeitsarbeit) eine formelle Partnership-/License-Anfrage bei Mojang stellen und die DHSN-Marke freigeben.
 -->
 
