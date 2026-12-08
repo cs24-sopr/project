@@ -70,15 +70,15 @@ Sprecher: Lucas
 class: mc-lucas
 ---
 
-# Einleitung: Warum das Projekt?
+# Einleitung: Projekt & Minecraft Bedrock
 
-<div class="grid grid-cols-12 gap-6 mt-4 items-center">
+<div class="grid grid-cols-12 gap-6 mt-3 items-center">
 <div class="col-span-7">
 
-- Virtueller Nachbau der DHSN Leipzig als interaktives Minecraft-Erlebnis
-- Campus, Räume und Labore erkunden, Dozierende als NPCs treffen
-- Studiengänge spielerisch über Quests und Minispiele kennenlernen
-- Ziel: Bekanntheitsgrad steigern und Studieninteressierte erreichen
+- **Projektziel:** Virtueller Nachbau der DHSN Leipzig (Campus, NPCs, Quests & Minispiele) für Studieninteressierte
+- **Plattformwahl Bedrock:** Läuft nativ auf Windows, Android, iOS, ChromeOS (Linux mit Workaround)
+- **Einfache Verteilung:** Eigenständiges Add-on (`.mcworld` / `.mctemplate`) zum Direktimport ohne Modloader
+- **Vorwissen:** Vorhandene Bedrock-Erfahrung in der Seminargruppe
 
 </div>
 <div class="col-span-5">
@@ -91,67 +91,8 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Motivation des Gesamtprojekts: Die DHSN am Standort Leipzig virtuell erlebbar machen, Hemmschwellen abbauen und bei Studieninteressierten sowie z. B. am Tag der offenen Tür Interesse wecken.
--->
-
----
-class: mc-lucas
----
-
-# Einleitung: Warum Minecraft Bedrock?
-
-<div class="grid grid-cols-5 gap-3 mt-3">
-  <div class="mc-team-tile text-center">
-    <div class="mc-team-name">Windows</div>
-    <div class="mc-team-meta">Nativ</div>
-  </div>
-  <div class="mc-team-tile text-center">
-    <div class="mc-team-name">Android</div>
-    <div class="mc-team-meta">Nativ</div>
-  </div>
-  <div class="mc-team-tile text-center">
-    <div class="mc-team-name">iOS</div>
-    <div class="mc-team-meta">Nativ</div>
-  </div>
-  <div class="mc-team-tile text-center">
-    <div class="mc-team-name">ChromeOS</div>
-    <div class="mc-team-meta">Nativ</div>
-  </div>
-  <div class="mc-team-tile text-center">
-    <div class="mc-team-name">Linux</div>
-    <div class="mc-team-meta">Workaround</div>
-  </div>
-</div>
-
-<div class="grid grid-cols-2 gap-5 mt-4">
-<div class="mc-card mc-card-green">
-<div class="mc-card-title">Zielgruppe & Einstieg</div>
-
-- Hohe Bekanntheit bei Studieninteressierten
-- Niedrige Einstiegshürde ohne technisches Vorwissen
-- Vorhandene Erfahrung in der Seminargruppe
-
-</div>
-<div class="mc-card mc-card-dirt">
-<div class="mc-card-title">Verteilung als Add-on</div>
-
-- Eigenständiges Paket (`.mcworld` und `.mctemplate`)
-- Keine manuelle Modloader-Installation nötig
-
-</div>
-</div>
-
-<div class="flex items-center justify-center gap-3 mt-4 text-sm">
-  <span class="mc-badge mc-badge-green">1. Download (.mcworld / .mctemplate)</span>
-  <span class="font-bold">-&gt;</span>
-  <span class="mc-badge">2. Direktimport in Bedrock</span>
-  <span class="font-bold">-&gt;</span>
-  <span class="mc-badge mc-badge-green">3. Sofort spielbar</span>
-</div>
-
-<!--
-Sprecher: Lucas
-Begründung der Technologiewahl: Ursprünglich bestand die Wahl zwischen Luanti (ehemals Minetest) und Minecraft. Die Entscheidung fiel auf Minecraft Bedrock, weil es in der Zielgruppe deutlich verbreiteter ist. Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten; ein Add-on lässt sich ohne manuelle Modloader-Installation direkt importieren.
+Motivation: DHSN am Standort Leipzig virtuell erlebbar machen, Hemmschwellen abbauen (z. B. Tag der offenen Tür).
+Technologiewahl: Ursprünglich bestand die Wahl zwischen Luanti (ehemals Minetest) und Minecraft. Die Entscheidung fiel auf Minecraft Bedrock, weil es in der Zielgruppe deutlich verbreiteter ist, auf Desktop und Mobilgeräten läuft und ein Add-on ohne manuelle Modloader-Installation direkt importiert werden kann.
 -->
 
 ---
@@ -203,7 +144,7 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Einordnung unseres Teams in die Gesamtstruktur der Seminargruppe CS24-1. Alle Fachteams arbeiten eigenständig an ihrem Produktteil.
+Einordnung in die Gesamtstruktur der Seminargruppe CS24-1: Ich erkläre im Detail nur unser Team (Organisation / RI), wichtig ist aber zu betonen, dass alle 6 Teams über die gesamte Laufzeit gleichmäßig ausgelastet waren.
 -->
 
 ---
@@ -214,19 +155,18 @@ class: mc-lucas
 
 <div class="grid grid-cols-2 gap-6 mt-4">
 <div class="mc-card mc-card-green">
-<div class="mc-card-title">Aufgabenpaket Team Organisation</div>
+<div class="mc-card-title">Team Organisation</div>
 
-- Entscheidungen herbeiführen und dokumentieren
-- Werkzeuge, Richtlinien und Entwicklungs-Server bereitstellen
-- Export und Bereitstellung des Bedrock-Add-ons zum Download
-- Teams beim Einhalten von Meilensteinen und Deadlines unterstützen
+- Werkzeuge, Richtlinien & Server bereitstellen
+- Export und Download des Bedrock-Add-ons koordinieren
+- Meilensteine und Deadlines begleiten
 
 </div>
 <div class="mc-card mc-card-dirt">
 <div class="mc-card-title">Querschnittsaufgabe RI</div>
 
-- Gesamtüberblick über Arbeitspakete, Schnittstellen, Abhängigkeiten und Risiken
-- Moderation und Integration, ohne fachliche Anforderungen der anderen Teams selbst zu schreiben
+- Überblick über Schnittstellen, Abhängigkeiten & Risiken
+- Moderation & Integration ohne eigene Fachanforderungen
 
 </div>
 </div>
@@ -607,7 +547,7 @@ class: mc-lucas
 <div class="mc-card mc-card-green">
 <div class="mc-card-title">Zum Projektabschluss umgesetzt</div>
 
-- Wöchentliche Statusberichte (KW 44 bis KW 49) und Gameplay-Tests abgeschlossen
+- Gameplay-Tests abgeschlossen
 - Spielbares Bedrock-Add-on und Projektdokumentation finalisiert
 - Logo (ohne Creeper) und `intro_music.ogg` rechtssicher ausgetauscht
 
@@ -676,7 +616,7 @@ class: mc-title-slide text-center
     <div class="text-xs opacity-80">20 Studierende aus CS24-1</div>
   </div>
   <div class="mc-card mc-card-gold py-3 px-4">
-    <div class="mc-card-title text-lg mb-1">6 Wochen</div>
+    <div class="mc-card-title text-lg mb-1">10 Wochen</div>
     <div class="text-xs opacity-80">Von der Idee zum Add-on</div>
   </div>
   <div class="mc-card mc-card-dirt py-3 px-4">
