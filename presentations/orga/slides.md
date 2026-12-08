@@ -183,7 +183,12 @@ class: mc-rick
 
 # Arbeitsweise und Werkzeuge
 
-<!-- Rick -->
+<!--
+Rick
+
+- wie Zusammenarbeit organisiert wurde
+- welche Werkzeuge wir dazu eingesetzt haben
+-->
 
 ---
 class: mc-rick
@@ -195,18 +200,32 @@ class: mc-rick
   - Anforderungen wuchsen mit dem Produkt
   - 6 Teams brauchten regelmäßige, vorzeigbare Zwischenstände
 - Unsere Umsetzung
-  - Elemente aus Scrum: Sprints, Backlog, Planung
+  - Elemente aus Scrum: Sprints, Planung, Backlog
   - Vorgaben nur an Schnittstellen
   - Freie Taktung pro Team (Sprint oder Kanban)
 
 <!--
 Sprecher: Rick
 
-Vorgaben: Einheitlich waren nur Board-Felder, Issue-Format, Review und Abgaberhythmus.
+zunächst zur Arbeitsweise...
 
-Sprint-Retrospektive hat sich z. B. nicht durchgesetzt.
+## agil
 
-Loser Wochenrhythmus, manche Reports nach Sprint, manche nach Kalenderwoche.
+- unklare Anforderungen
+- regelm. Zwischenstände
+
+## Umsetzung
+
+##### Elemente aus Scrum
+
+es war früh klar, dass wir uns an keine strikte Projektplanungsmethode halten können, daher..
+
+- Elemente aus Scrum die wir für sinnvoll halten
+- Vorgaben: Einheitlich nur
+  - Board-Felder
+  - Issue-Format
+  - Review
+  - Abgaberhythmus.
 -->
 
 ---
@@ -224,9 +243,10 @@ class: mc-rick
      - <Link to="reporting" title="Status-" /> und Testberichte (+ Vorlagen)
 - Werkzeug: Docusaurus
      - generiert HTML aus den Markdown-Dateien
+     - automatisches Deployment über GitHub Pages
      - freie Software (MIT)
      - React-Komponenten für interaktive Inhalte (z. B. Release-Vergleich)
-     - automatisches Deployment über GitHub Pages <!-- mehr dazu bei Jässin -->
+
 
 </div>
 <div class="col-span-5">
@@ -241,6 +261,27 @@ class: mc-rick
 
 <!--
 Sprecher: Rick
+
+## Markdown-Notizen
+
+**erstes Bild**: Richtlinien
+
+**zweites Bild**: Notizen
+
+Statusberichte: Lucas' Thema
+
+## Docusaurus
+
+- md -> html
+- deploy action
+- erweiterbar
+
+## apropos Erweiterbar - Test Prozess
+
+- React Komponente die Releases vergleicht
+- Tester zufällig aus allen ausgewählt
+- zwei, sprechen sich ab
+- schreiben einen Report & erstellen Issues
 -->
 
 ---
@@ -252,12 +293,12 @@ class: mc-rick
 <div class="grid grid-cols-12 gap-6 mt-4 items-center">
 <div class="col-span-7">
 
-- Ein zentrales Board für alle 6 Teams
-- Drei Ansichten:
+- Ein zentrales "Projekt" für alle 6 Teams
+- Auto-Add: Issue-Formular verknüpft neue Tickets direkt mit dem Board
+- verschiedene Ansichten:
     - Backlog: alle Issues, nach Team gefiltert
     - Planning: Gruppierung nach Sprint
     - Team-Sprint: aktives Board pro Team
-- Auto-Add: Issue-Formular verknüpft neue Tickets direkt mit dem Board
 - Felder: Assigned Team, Status, Story Points, Sprint
 
 </div>
@@ -272,13 +313,22 @@ class: mc-rick
 
 <!--
 Sprecher: Rick
+
+> zu GitHub als Werkzeug
+
+## drei Ansichten
+
 Neue Issues landen über das Issue-Formular automatisch auf Project #3. 
 
 - Backlog sammeln
 - Planning für Sprint-Planung
-- Team-Sprint für aktuellen Stand
+- Team-Sprint Board für aktuellen Stand
 
-Grenze: GitHub Projects kann Issues aus vielen Repos sammeln, aber Abhängigkeiten und Parent/Sub-Issues nicht sauber repoübergreifend abbilden. Deshalb gab es pro Quest-Meilenstein manuelle Tracking-Tickets.
+## Felder pro Issue
+
+Pflicht:
+- zugewiesenes Team
+- Bearbeitungsstatus
 -->
 
 ---
@@ -304,20 +354,37 @@ class: mc-rick
 <div class="col-span-5">
   <AnimatedImageList
     :images="[
-      { src: '/tracking-ticket.png', caption: 'Tracking-Ticket' },
       { src: '/issue-templates.png', caption: 'Issue Templates' },
-    ]"
+      { src: '/tracking-ticket.png', caption: 'Tracking-Ticket' },    
+]"
   />
 </div>
 </div>
 
 <!--
 Sprecher: Rick
-GitHub ist bei uns mehr als Ablage: Issue Forms erzwingen WHAT, HOW und TEST, das Formular hängt das Ticket automatisch ins Board, und die Kennung TEAM#Issue-ID verbindet Doku, Commit und PR. Das PR-Template und der Review sichern die Qualität, Squash-Merge hält das Git-Log lesbar. Conventional Commits und Dependabot sind kleine Regeln mit großer Wirkung.
 
-Das Quality Gate ist nicht nur Konvention: Ein aktives Ruleset auf main verlangt einen Approval, erlaubt nur Squash-Merges und verlangt die Required Status Checks. Damit kommt kein PR am Review vorbei.
+> manches lies sich konfigurieren, anderes war bloße Konvention
 
-Beispiel für die Kette: Aus einem Issue wird ein Branch, ein PR, ein Review und am Ende ein Release. Diese Kette ist für alle sechs Teams gleich, unabhängig davon, ob jemand Code, Assets oder Doku ändert.
+## Konfigurationen
+
+PR:
+- Commits in Pull-Requests squashen bevor ein Merge stattfinden darf
+- wenigstens eine Zustimmung vor merge
+
+Issues: **Bild 1**
+- Templates geben klare Struktur - impl. Person hat klare Anweisung, Ergebnis zufriedenstellend
+
+Dependency-Analysis:
+- Dependabot, welcher von sich aus PR öffnet
+
+## Einschränkung - Tracking ticket
+
+**Bild 2** - Issue tracking für uns nur über Hyperlinks in Tracking Tickets realisierbar, Bsp: Quest 2:
+- in verschiedene Repos verteilte Issues
+- Meilensteine und Relation nur innerhalb eines Repos möglich
+
+also Orga Team betreut :)
 -->
 
 ---
