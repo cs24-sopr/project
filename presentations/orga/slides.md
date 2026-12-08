@@ -82,14 +82,9 @@ class: mc-lucas
 
 </div>
 <div class="col-span-5">
-  <!-- TODO Lucas: In-Game-Screenshot einfügen -->
-  <div class="mc-card mc-card-gold text-center py-10 px-4">
-    <div class="border-2 border-dashed border-[#7d5738] p-6 bg-[#f4f3ec]">
-      <div class="font-bold text-base mb-2">Platzhalter: Screenshot</div>
-      <div class="text-sm opacity-80">
-        In-Game-Ansicht des nachgebauten DHSN-Campus (z. B. Hauptgebäude oder Labor)
-      </div>
-    </div>
+  <div class="mc-card mc-card-gold p-2">
+    <img src="/dhsn-campus-screenshot.jpg" alt="DHSN Leipzig Campus in Minecraft" class="w-full h-auto object-cover" />
+    <div class="text-xs text-center opacity-75 mt-1.5">Nachgebauter DHSN-Campus in Minecraft Bedrock</div>
   </div>
 </div>
 </div>
