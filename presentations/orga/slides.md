@@ -144,7 +144,7 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Einordnung in die Gesamtstruktur der Seminargruppe CS24-1: Ich erkläre im Detail nur unser Team (Organisation / RI), wichtig ist aber zu betonen, dass alle 6 Teams über die gesamte Laufzeit gleichmäßig ausgelastet waren.
+Nur 1 Satz sagen: "Insgesamt 20 Personen in 6 Teams, alle gleichmäßig ausgelastet - ich zeige exemplarisch unser Team (Organisation / RI)."
 -->
 
 ---
@@ -604,69 +604,40 @@ Ehrliche Reflexion über die größten organisatorischen Hürden während der Pr
 class: mc-lucas
 ---
 
-# Offene Punkte und weiteres Vorgehen
+# Ausblick und Fazit
 
 <div class="mb-4 mt-1">
   <span class="mc-badge mc-badge-green">Ansprechpartner nach Projektabschluss: Lucas Hummitzsch und Rick Omonsky</span>
 </div>
 
 <div class="grid grid-cols-2 gap-5 mt-3">
-<div class="mc-card mc-card-green">
-<div class="mc-card-title">Zum Projektabschluss umgesetzt</div>
-
-- Gameplay-Tests abgeschlossen
-- Spielbares Bedrock-Add-on und Projektdokumentation finalisiert
-- Logo (ohne Creeper) und `intro_music.ogg` rechtssicher ausgetauscht
-
-</div>
 <div class="mc-card mc-card-dirt">
-<div class="mc-card-title">Ausblick: Öffentliches Release</div>
+<div class="mc-card-title">Offene Punkte: Öffentliches Release</div>
 
 - MIT-Zustimmungen aller Contributors per Commit abschließen
 - In-Game-Credits und separates Release-Repository bereitstellen
 - Rechtliche Abstimmung mit Justiziariat (DHSN) und Mojang klären
 
 </div>
+<div class="mc-card mc-card-green">
+<div class="mc-card-title">Weitere Ideen & Fazit</div>
+
+- Veröffentlichung auf Add-on-Plattformen, Website & Tag der offenen Tür
+- Sehr gute Zusammenarbeit über alle 6 Teams hinweg
+- Hohe Motivation bis zum lauffähigen Produkt
+
+</div>
 </div>
 
 <!--
 Sprecher: Lucas
-Transparenter Blick auf die verbleibenden Restaufgaben nach dem Präsentationstermin am 09.12., insbesondere für ein sauberes öffentliches Release.
+Kurz halten! Im Vortrag nur 1 Satz zum Release sagen: "Für ein öffentliches Release klären wir noch MIT-Zustimmungen, Credits sowie Justiziariat/Mojang" - Details erst bei Rückfragen! Danach kurz Ideen & Fazit (1 Satz) nennen.
 Hinweis zu den Credits: In-Game-Credits wurden zwar abgestimmt, aber zeitlich bis zum 09.12. bewusst nicht mehr ins Add-on geschoben und werden stattdessen für das öffentliche Release nachgeholt.
-Rechtliches / Minecraft-Veröffentlichung (aus Issue #97 & #142):
+Rechtliches / Minecraft-Veröffentlichung (Spickzettel für Q&A, aus Issue #97 & #142):
 - Pflicht-Disclaimer auf jeder Download-Seite: "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
 - Branding: "Minecraft" nur im Sekundärtitel; keine offiziellen Logos, geschützte Fonts oder Creeper-Gesicht in Icons/Bannern (Logo ohne Creeper bereits umgesetzt).
 - Assets & Lizenz: Keine Mojang-Originaldateien; alle Assets selbst erstellt oder rechtssicher lizenziert (intro_music.ogg bereits durch frei lizenzierte Datei ersetzt) + MIT-Zustimmung aller Contributors per Commit.
 - Hochschul-Marketing ("Constructed promotions"): Reine Semesterarbeit/Prüfung ist erlaubt; offizielles DHSN-Marketing (dhsn.de, Social Media, Tag der offenen Tür) ist ohne schriftliche Mojang-Erlaubnis untersagt. Dafür muss die DHSN (Justiziariat / Öffentlichkeitsarbeit) eine formelle Partnership-/License-Anfrage bei Mojang stellen und die DHSN-Marke freigeben.
--->
-
----
-class: mc-lucas
----
-
-# Weitere Ideen und Fazit
-
-<div class="grid grid-cols-2 gap-6 mt-4">
-<div class="mc-card mc-card-dirt">
-<div class="mc-card-title">Weitere Ideen</div>
-
-- Registrierung und Veröffentlichung auf gängigen Add-on-Plattformen
-- Bereitstellung zum Download auf der eigenen Projekt-Website
-- Spielbare Präsentation beim Tag der offenen Tür der DHSN Leipzig
-
-</div>
-<div class="mc-card mc-card-green">
-<div class="mc-card-title">Fazit</div>
-
-- Zusammenarbeit über alle 6 Teams hinweg lief sehr gut
-- Hohe Motivation in der Seminargruppe und sichtbare Fortschritte bis zum lauffähigen Produkt
-
-</div>
-</div>
-
-<!--
-Sprecher: Lucas
-Positiver Abschluss und Ausblick auf die weitere Nutzung von DHSN-Craft über das Modul hinaus.
 -->
 
 ---
