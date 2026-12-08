@@ -482,6 +482,33 @@ class: mc-jaessin
 </div>
 
 ---
+class: mc-jaessin
+---
+
+# Action Workflows
+
+```yml
+name: Export Status Report PDF
+
+on:
+  workflow_dispatch:
+    inputs:
+      # [...]
+
+permissions:
+  contents: write
+
+jobs:
+  export-pdf:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        # [...]
+```
+
+---
 layout: section
 class: mc-lucas
 ---
