@@ -156,7 +156,7 @@ class: mc-lucas
 
 <!--
 Sprecher: Lucas
-Begründung der Technologiewahl: Ursprünglich bestand die Wahl zwischen Luanti (ehemals Minetest) und Minecraft. Die Entscheidung fiel auf Minecraft Bedrock, weil es in der Zielgruppe deutlich verbreiteter ist. Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten; ein AddOn lässt sich ohne manuelle Modloader-Installation direkt importieren.
+Begründung der Technologiewahl: Ursprünglich bestand die Wahl zwischen Luanti (ehemals Minetest) und Minecraft. Die Entscheidung fiel auf Minecraft Bedrock, weil es in der Zielgruppe deutlich verbreiteter ist. Im Gegensatz zur Java-Edition läuft Bedrock auf Desktop und Mobilgeräten; ein Add-on lässt sich ohne manuelle Modloader-Installation direkt importieren.
 -->
 
 ---
@@ -223,7 +223,7 @@ class: mc-lucas
 
 - Entscheidungen herbeiführen und dokumentieren
 - Werkzeuge, Richtlinien und Entwicklungs-Server bereitstellen
-- Export und Bereitstellung des Bedrock AddOns zum Download
+- Export und Bereitstellung des Bedrock-Add-ons zum Download
 - Teams beim Einhalten von Meilensteinen und Deadlines unterstützen
 
 </div>
@@ -256,22 +256,22 @@ class: mc-rick
 
 # Agile Arbeitsweise
 
-- Warum Agil?
+- Warum agil?
   - Anforderungen wuchsen mit dem Produkt
   - 6 Teams brauchten regelmäßige, vorzeigbare Zwischenstände
-- unsere Umsetzung
+- Unsere Umsetzung
   - Elemente aus Scrum: Sprints, Backlog, Planung
   - Vorgaben nur an Schnittstellen
-  - freie Taktung pro Team (Sprint oder Kanban)
+  - Freie Taktung pro Team (Sprint oder Kanban)
 
 <!--
 Sprecher: Rick
 
 Vorgaben: Einheitlich waren nur Board-Felder, Issue-Format, Review und Abgaberhythmus.
 
-Sprint Retrospektive hat sich zb nicht durchgesetzt.
+Sprint-Retrospektive hat sich z. B. nicht durchgesetzt.
 
-Loser Wochenrhythmus, manche reports nach Sprint, manche nach Kalenderwoche 
+Loser Wochenrhythmus, manche Reports nach Sprint, manche nach Kalenderwoche.
 -->
 
 ---
@@ -291,7 +291,7 @@ class: mc-rick
      - generiert HTML aus den Markdown-Dateien
      - freie Software (MIT)
      - React-Komponenten für interaktive Inhalte (z. B. Release-Vergleich)
-     - automatisches Deployment über GitHub Pages <!-- mehr dazu bei Jässin rahh -->
+     - automatisches Deployment über GitHub Pages <!-- mehr dazu bei Jässin -->
 
 </div>
 <div class="col-span-5">
@@ -339,11 +339,11 @@ class: mc-rick
 Sprecher: Rick
 Neue Issues landen über das Issue-Formular automatisch auf Project #3. 
 
-- backlog sammeln
-- planning fuer sprint planung
-- team sprint fuer aktuellen Stand
+- Backlog sammeln
+- Planning für Sprint-Planung
+- Team-Sprint für aktuellen Stand
 
-Grenze: GitHub Projects kann Issues aus vielen Repos sammeln, aber Abhängigkeiten und Parent/Sub-Issues nicht sauber repoübergreifend abbilden. Deshalb gab es pro Quest-Meilenstein manuelle Tracking-Tickets. 
+Grenze: GitHub Projects kann Issues aus vielen Repos sammeln, aber Abhängigkeiten und Parent/Sub-Issues nicht sauber repoübergreifend abbilden. Deshalb gab es pro Quest-Meilenstein manuelle Tracking-Tickets.
 -->
 
 ---
@@ -357,19 +357,19 @@ class: mc-rick
 <div class="grid grid-cols-12 gap-6 mt-4 items-start">
 <div class="col-span-7">
 
-- teilweise Konventionen, teils konfigurierbare Einstellungen
-    - Pull-Requests: Squash-Merge -> nachvollziehbares Git Log
+- Teilweise Konventionen, teils konfigurierbare Einstellungen
+    - Pull Requests: Squash-Merge -> nachvollziehbares Git-Log
     - Issue Templates
     - Dependency-Analysis: Dependabot
-- Einschränkungen in Arbeit zwischen Repositories
+- Einschränkungen in der Arbeit zwischen Repositories
     - Board
-    - Tracking Tickets
+    - Tracking-Tickets
 
 </div>
 <div class="col-span-5">
   <AnimatedImageList
     :images="[
-      { src: '/tracking-ticket.png', caption: 'Tracking Ticket' },
+      { src: '/tracking-ticket.png', caption: 'Tracking-Ticket' },
       { src: '/issue-templates.png', caption: 'Issue Templates' },
     ]"
   />
@@ -586,7 +586,7 @@ class: mc-lucas
 <div class="mc-card-title">Zum Projektabschluss umgesetzt</div>
 
 - Wöchentliche Statusberichte (KW 44 bis KW 49) und Gameplay-Tests abgeschlossen
-- Spielbares Bedrock-AddOn und Projektdokumentation finalisiert
+- Spielbares Bedrock-Add-on und Projektdokumentation finalisiert
 - Logo (ohne Creeper) und `intro_music.ogg` rechtssicher ausgetauscht
 
 </div>
